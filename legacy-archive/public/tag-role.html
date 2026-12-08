@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tag Role — Synchro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="onboarding.css" />
+  </head>
+  <body>
+    <main class="page-wrapper" data-node-id="253:1386">
+      <section class="role-tag-card" aria-labelledby="role-tag-title" data-node-id="201:732">
+        <header class="role-tag-header" data-node-id="201:733">
+          <h1 id="role-tag-title" class="card-title" data-node-id="201:734">
+            Tag Role
+          </h1>
+          <p class="role-tag-subtitle" data-node-id="201:735">
+            Pilih role spesifik berdasarkan spesialisasi yang kamu pilih sebelumnya
+          </p>
+          <div class="role-tag-progress-wrap" data-node-id="201:736">
+            <div
+              class="progress-bar"
+              role="progressbar"
+              aria-label="Langkah 5 dari 5"
+              aria-valuenow="5"
+              aria-valuemin="1"
+              aria-valuemax="5"
+              data-node-id="201:737"
+            >
+              <span class="progress-step is-active" data-node-id="201:738"></span>
+              <span class="progress-step is-active" data-node-id="201:739"></span>
+              <span class="progress-step is-active" data-node-id="201:740"></span>
+              <span class="progress-step is-active" data-node-id="201:741"></span>
+              <span class="progress-step is-active" data-node-id="201:742"></span>
+            </div>
+          </div>
+        </header>
+
+        <div class="selected-spec-banner" data-node-id="201:743">
+          <div class="selected-spec-left" data-node-id="201:744">
+            <span class="selected-spec-label" data-node-id="201:746">Spesialisasi dipilih:</span>
+            <div id="selected-spec-pills" class="selected-spec-pills">
+              <span class="spec-pill" data-node-id="201:747">Teknologi</span>
+              <span class="spec-pill" data-node-id="201:749">Desain</span>
+            </div>
+          </div>
+          <a href="spesialisasi.html" id="change-spec-link" class="change-spec-link" data-node-id="201:751">
+            Ubah spesialisasi
+          </a>
+        </div>
+
+        <form id="role-tag-form" class="role-tag-form" novalidate>
+          <div id="role-sections-wrap" class="role-sections-wrap" data-node-id="201:753">
+            <section class="role-section" aria-labelledby="heading-teknologi" data-node-id="201:754">
+              <h2 id="heading-teknologi" class="role-section-heading" data-node-id="201:756">
+                TEKNOLOGI
+              </h2>
+              <div class="role-tags-list" data-node-id="201:757">
+                <button type="button" class="role-tag-btn is-selected" aria-pressed="true" data-role-tag="Frontend Engineer" data-node-id="201:758">
+                  Frontend Engineer
+                </button>
+                <button type="button" class="role-tag-btn" aria-pressed="false" data-role-tag="Backend Engineer" data-node-id="201:760">
+                  Backend Engineer
+                </button>
+                <button type="button" class="role-tag-btn" aria-pressed="false" data-role-tag="Fullstack Developer" data-node-id="201:762">
+                  Fullstack Developer
+                </button>
+                <button type="button" class="role-tag-btn" aria-pressed="false" data-role-tag="Mobile Developer" data-node-id="201:764">
+                  Mobile Developer
+                </button>
+                <button type="button" class="role-tag-btn" aria-pressed="false" data-role-tag="Data / AI Engineer" data-node-id="201:766">
+                  Data / AI Engineer
+                </button>
+                <button type="button" class="role-tag-btn" aria-pressed="false" data-role-tag="DevOps / Cloud" data-node-id="201:768">
+                  DevOps / Cloud
+                </button>
+              </div>
+            </section>
+
+            <section class="role-section" aria-labelledby="heading-desain" data-node-id="201:770">
+              <h2 id="heading-desain" class="role-section-heading" data-node-id="201:772">
+                DESAIN
+              </h2>
+              <div class="role-tags-list" data-node-id="201:773">
+                <button type="button" class="role-tag-btn is-selected" aria-pressed="true" data-role-tag="UI/UX Designer" data-node-id="201:774">
+                  UI/UX Designer
+                </button>
+                <button type="button" class="role-tag-btn" aria-pressed="false" data-role-tag="Product Designer" data-node-id="201:776">
+                  Product Designer
+                </button>
+                <button type="button" class="role-tag-btn" aria-pressed="false" data-role-tag="UX Researcher" data-node-id="201:778">
+                  UX Researcher
+                </button>
+                <button type="button" class="role-tag-btn" aria-pressed="false" data-role-tag="Graphic Designer" data-node-id="201:780">
+                  Graphic Designer
+                </button>
+                <button type="button" class="role-tag-btn" aria-pressed="false" data-role-tag="3D / Motion" data-node-id="201:782">
+                  3D / Motion
+                </button>
+              </div>
+            </section>
+          </div>
+
+          <footer class="role-tag-footer" data-node-id="201:784">
+            <button type="submit" id="role-tag-finish-btn" class="btn-profile-primary" data-node-id="201:785">
+              Selesai
+            </button>
+            <button type="button" id="role-tag-skip-btn" class="btn-profile-secondary" data-node-id="201:787">
+              Lewati
+            </button>
+          </footer>
+        </form>
+      </section>
+    </main>
+
+    <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="onboarding.js"></script>
+  </body>
+</html>

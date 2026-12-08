@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menunggu Verifikasi — Synchro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/onboarding.css">
+  <link rel="stylesheet" href="css/lengkapi-organisasi.css">
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="organization-status-card organization-status-card--waiting" aria-labelledby="organization-status-title">
+      <header class="organization-status-header">
+        <div class="organization-status-icon organization-status-icon--clock"><span>◷</span></div>
+        <h1 id="organization-status-title" class="card-title">Menunggu Verifikasi Organisasi</h1>
+        <p>Tim kami sedang memverifikasi data dan dokumen penyelenggara.<br>Proses ini memakan waktu maksimal 1–3×24 jam.</p>
+        <progress class="organization-status-native-progress" max="5" value="4" aria-label="Langkah 4 dari 5">4 dari 5</progress>
+        <div class="organization-progress" aria-hidden="true">
+          <span class="is-active"></span><span class="is-active"></span><span class="is-active"></span><span class="is-active"></span><span></span>
+        </div>
+      </header>
+
+      <section class="waiting-summary" aria-label="Ringkasan organisasi">
+        <div class="waiting-summary__top">
+          <div class="waiting-logo"><img src="assets/icon-organisasi.svg" alt="Logo organisasi"></div>
+          <div><strong>Himpunan Mahasiswa Sistem Informasi</strong><small>Himpunan Mahasiswa · UPN “Veteran” Jawa Timur</small></div>
+        </div>
+        <div class="waiting-estimate"><span>Status</span><strong>Menunggu Verifikasi</strong></div>
+        <div class="waiting-timeline">
+          <div class="waiting-step is-done"><span>✓</span><div><strong>Data &amp; SK Panitia diterima</strong><small>Tanggal pengiriman: Hari ini</small></div></div>
+          <div class="waiting-step is-current"><span>◷</span><div><strong>Validasi kepala akun organisasi</strong><small>Sedang diproses</small></div></div>
+          <div class="waiting-step"><span>⋯</span><div><strong>Notifikasi aktivasi dikirim ke email</strong><small>Menunggu</small></div></div>
+        </div>
+      </section>
+
+      <div class="organization-status-actions"><a class="organization-back" href="lengkapi-profil-organisasi.html">Kembali ke Profil</a></div>
+    </section>
+  </main>
+  <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+  <script src="js/onboarding.js"></script>
+  <script>
+    const organizationName = new URLSearchParams(location.search).get('name');
+    if (organizationName) document.querySelector('.waiting-summary__top strong').textContent = organizationName;
+  </script>
+</body>
+</html>

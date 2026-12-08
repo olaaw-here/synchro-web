@@ -1,0 +1,80 @@
+@layer theme, base, legacy, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@import "./legacy/login.css" layer(legacy);
+@import "./legacy/onboarding.css" layer(legacy);
+@import "./legacy/lengkapi-organisasi.css" layer(legacy);
+@import "./legacy/dashboard.css" layer(legacy);
+@import "./legacy/kompetisi.css" layer(legacy);
+@import "./legacy/detail-kompetisi.css" layer(legacy);
+@import "./legacy/rekrutmen.css" layer(legacy);
+@import "./legacy/tim-saya.css" layer(legacy);
+@import "./legacy/lamaran.css" layer(legacy);
+@import "./legacy/profil.css" layer(legacy);
+@import "./legacy/organisasi.css" layer(legacy);
+
+@theme {
+  --color-synchro-orange: #ff5b0a;
+  --color-synchro-orange-deep: #e24b00;
+  --color-synchro-red: #cc2b02;
+  --color-synchro-ink: #231e1b;
+  --color-synchro-ink-2: #4a433e;
+  --color-synchro-muted: #756c65;
+  --color-synchro-border: #e6e0db;
+  --color-synchro-plum: #7b2a55;
+  --color-onboarding-primary: #ff5b0a;
+  --color-onboarding-text: #141413;
+  --color-onboarding-muted: #575652;
+  --color-onboarding-border: #dcd9d0;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", system-ui, sans-serif;
+  --font-team: "Space Grotesk", "Inter", sans-serif;
+  --font-body-alt: "Liberation Sans", "Arimo", Arial, sans-serif;
+
+  --breakpoint-legacy-lg: 1180px;
+  --breakpoint-legacy-md: 1024px;
+  --breakpoint-legacy-sm: 641px;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  .legacy-auth,
+  .legacy-onboarding,
+  .legacy-dashboard {
+    min-height: 100vh;
+  }
+
+  /* Native progress pada halaman profil organisasi hanya untuk a11y;
+     tampilan visual memakai .organization-progress. */
+  .legacy-onboarding .organization-progress-native {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .legacy-auth *,
+  .legacy-auth *::before,
+  .legacy-auth *::after,
+  .legacy-onboarding *,
+  .legacy-onboarding *::before,
+  .legacy-onboarding *::after,
+  .legacy-dashboard *,
+  .legacy-dashboard *::before,
+  .legacy-dashboard *::after {
+    box-sizing: border-box;
+  }
+}

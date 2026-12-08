@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lengkapi Profil — Synchro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/onboarding.css" />
+  </head>
+  <body>
+    <main class="page-wrapper" data-node-id="253:1362">
+      <section class="profile-card" aria-labelledby="profile-title" data-node-id="201:565">
+        <a class="back-link" href="verifikasi-akun.html" aria-label="Kembali">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5"/>
+            <path d="M12 19l-7-7 7-7"/>
+          </svg>
+        </a>
+        <header class="profile-header" data-node-id="201:566">
+          <h1 id="profile-title" class="card-title" data-node-id="201:567">
+            Lengkapi Profil
+          </h1>
+          <div class="profile-subtitle-wrap" data-node-id="201:568">
+            <p class="profile-subtitle" data-node-id="201:569">
+              Isi informasi akademik dan tautan karyamu agar tim mudah<br />
+              mengenalimu
+            </p>
+          </div>
+          <div class="profile-progress-wrap" data-node-id="201:570">
+            <div
+              class="progress-bar"
+              role="progressbar"
+              aria-label="Langkah 3 dari 5"
+              aria-valuenow="3"
+              aria-valuemin="1"
+              aria-valuemax="5"
+              data-node-id="201:571"
+            >
+              <span class="progress-step is-active" data-node-id="201:572"></span>
+              <span class="progress-step is-active" data-node-id="201:573"></span>
+              <span class="progress-step is-active" data-node-id="201:574"></span>
+              <span class="progress-step" data-node-id="201:575"></span>
+              <span class="progress-step" data-node-id="201:576"></span>
+            </div>
+          </div>
+        </header>
+
+        <form id="profile-form" class="profile-form" novalidate data-node-id="201:577">
+          <div class="avatar-upload-section" data-node-id="201:578">
+            <span class="avatar-label" data-node-id="201:580">Foto Profil</span>
+            <div class="avatar-trigger-wrap" data-node-id="201:581">
+              <button
+                type="button"
+                id="avatar-upload-btn"
+                class="avatar-upload-btn"
+                aria-label="Unggah foto profil"
+                data-node-id="201:582"
+              >
+                <img
+                  id="avatar-camera-icon"
+                  src="assets/icon-camera.svg"
+                  width="22"
+                  height="22"
+                  alt=""
+                  class="avatar-camera-icon"
+                  data-node-id="201:583"
+                />
+                <img
+                  id="avatar-preview-img"
+                  src=""
+                  alt="Preview foto profil"
+                  class="avatar-preview-img"
+                  hidden
+                />
+              </button>
+              <span class="avatar-plus-badge" aria-hidden="true" data-node-id="201:586">
+                <img
+                  src="assets/icon-plus.svg"
+                  width="14"
+                  height="14"
+                  alt=""
+                  class="avatar-plus-icon"
+                  data-node-id="201:587"
+                />
+              </span>
+              <input
+                id="avatar-file-input"
+                type="file"
+                accept="image/jpeg,image/png"
+                class="sr-only"
+              />
+            </div>
+            <p class="avatar-hint" data-node-id="201:591">
+              Ketuk untuk unggah foto · JPG/PNG maks. 2 MB
+            </p>
+          </div>
+
+          <div class="field-row-two" data-node-id="201:592">
+            <div class="field-group field-col" data-node-id="201:593">
+              <label for="university-select" class="field-label" data-node-id="201:595">
+                Universitas
+              </label>
+              <div class="select-wrap" data-node-id="201:596">
+                <select
+                  id="university-select"
+                  name="university"
+                  class="field-select"
+                  data-node-id="201:597"
+                >
+                  <option value="UPN “Veteran” Jawa Timur" selected>
+                    UPN “Veteran” Jawa Timur
+                  </option>
+                  <option value="Institut Teknologi Sepuluh Nopember">
+                    Institut Teknologi Sepuluh Nopember
+                  </option>
+                  <option value="Universitas Airlangga">Universitas Airlangga</option>
+                  <option value="Universitas Indonesia">Universitas Indonesia</option>
+                  <option value="Institut Teknologi Bandung">Institut Teknologi Bandung</option>
+                  <option value="Universitas Gadjah Mada">Universitas Gadjah Mada</option>
+                  <option value="Universitas Brawijaya">Universitas Brawijaya</option>
+                </select>
+                <img
+                  src="assets/icon-chevron-down.svg"
+                  width="14"
+                  height="14"
+                  alt=""
+                  class="select-chevron"
+                  data-node-id="201:600"
+                />
+              </div>
+            </div>
+
+            <div class="field-group field-col" data-node-id="201:602">
+              <label for="study-program" class="field-label" data-node-id="201:604">
+                Program Studi
+              </label>
+              <input
+                id="study-program"
+                name="study_program"
+                type="text"
+                class="field-input"
+                placeholder="Contoh: Sistem Informasi"
+                required
+                data-node-id="201:605"
+              />
+            </div>
+          </div>
+
+          <div class="field-group" data-node-id="201:608">
+            <label for="cv-link" class="field-label" data-node-id="201:610">
+              Link CV
+            </label>
+            <input
+              id="cv-link"
+              name="cv_link"
+              type="url"
+              class="field-input"
+              placeholder="Contoh: https://drive.google.com/..."
+              data-node-id="201:612"
+            />
+          </div>
+
+          <div class="field-group" data-node-id="201:621">
+            <label for="portfolio-link" class="field-label" data-node-id="201:623">
+              Link Portofolio (opsional)
+            </label>
+            <input
+              id="portfolio-link"
+              name="portfolio_link"
+              type="url"
+              class="field-input"
+              placeholder="Contoh: https://github.com/username atau link Figma"
+              data-node-id="201:624"
+            />
+          </div>
+
+          <footer class="profile-footer" data-node-id="201:627">
+            <button type="submit" id="profile-continue-btn" class="btn-profile-primary" data-node-id="201:628">
+              Lanjutkan
+            </button>
+            <button type="button" id="profile-skip-btn" class="btn-profile-secondary" data-node-id="201:630">
+              Lewati
+            </button>
+          </footer>
+        </form>
+      </section>
+    </main>
+
+    <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="js/onboarding.js"></script>
+  </body>
+</html>

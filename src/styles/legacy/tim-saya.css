@@ -1,0 +1,762 @@
+/* Migrated from legacy-archive/css/tim-saya.css. Declarations unchanged; selectors scoped to .legacy-dashboard. */
+.legacy-dashboard .team-page {
+    background: #fff8f5
+}
+
+.legacy-dashboard .team-page .main {
+    max-width: 1040px
+}
+
+.legacy-dashboard .team-shell {
+    padding: 12px 0 48px
+}
+
+.legacy-dashboard .team-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-bottom: 14px
+}
+
+.legacy-dashboard .team-heading h1 {
+    font: 700 25px/32px var(--font-head);
+    letter-spacing: -.4px
+}
+
+.legacy-dashboard .team-heading p {
+    font-size: 10.5px;
+    line-height: 16px;
+    color: #777
+}
+
+.legacy-dashboard .team-tabs {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+    margin: -38px 0 12px
+}
+
+.legacy-dashboard .team-tab {
+    height: 27px;
+    padding: 0 11px;
+    border: 0;
+    border-radius: 7px;
+    background: #fff4ed;
+    color: #777;
+    font-size: 8.5px
+}
+
+.legacy-dashboard .team-tab.is-active {
+    background: var(--orange);
+    color: #fff
+}
+
+.legacy-dashboard .team-overview {
+    padding: 12px 14px 10px;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 3px 10px rgba(35, 30, 27, .04)
+}
+
+.legacy-dashboard .team-overview__competition {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 38px;
+    padding: 0 4px 8px;
+    border-bottom: 1px solid #eee
+}
+
+.legacy-dashboard .team-overview__competition>div {
+    display: flex;
+    align-items: center;
+    gap: 5px
+}
+
+.legacy-dashboard .team-overview__competition span {
+    font-size: 8.5px;
+    color: #555
+}
+
+.legacy-dashboard .team-overview__competition b {
+    height: 18px;
+    padding: 0 7px;
+    border-radius: 999px;
+    background: #fff0d7;
+    color: #a77735;
+    display: grid;
+    place-items: center;
+    font-size: 7.5px
+}
+
+.legacy-dashboard .team-overview__competition b:last-child {
+    background: #eee;
+    color: #777
+}
+
+.legacy-dashboard .team-overview__competition p {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 8.5px;
+    color: #777
+}
+
+.legacy-dashboard .team-overview__competition p strong {
+    color: #a77735
+}
+
+.legacy-dashboard .team-overview__competition .ico {
+    width: 13px;
+    height: 13px;
+    color: #c63d24
+}
+
+.legacy-dashboard .team-overview__main {
+    display: grid;
+    grid-template-columns: 62px 1fr 150px;
+    gap: 10px;
+    align-items: center;
+    padding-top: 10px
+}
+
+.legacy-dashboard .team-logo {
+    width: 62px;
+    height: 62px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #1a2f70, #283b9e);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font: 700 25px var(--font-head);
+    box-shadow: inset 0 0 20px rgba(255, 255, 255, .08)
+}
+
+.legacy-dashboard .team-overview__identity h2 {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font: 700 14px/18px var(--font-head);
+    margin: 0
+}
+
+.legacy-dashboard .team-overview__identity h2 span {
+    font: 600 7.5px/12px var(--font-body);
+    color: #4a9a68
+}
+
+.legacy-dashboard .team-overview__identity h2 i {
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #4a9a68
+}
+
+.legacy-dashboard .team-score {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    margin: 5px 0
+}
+
+.legacy-dashboard .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%
+}
+
+.legacy-dashboard .dot.orange {
+    background: #ff7a38
+}
+
+.legacy-dashboard .dot.gray {
+    background: #e1e1df
+}
+
+.legacy-dashboard .team-score strong {
+    font-size: 7.5px;
+    color: #777;
+    margin-left: 4px
+}
+
+.legacy-dashboard .team-overview__identity p {
+    font-size: 7.5px;
+    color: #777
+}
+
+.legacy-dashboard .team-overview__identity p a {
+    margin-left: 8px;
+    color: #f06b32;
+    text-decoration: underline
+}
+
+.legacy-dashboard .team-overview__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 6px
+}
+
+.legacy-dashboard .edit-team {
+    height: 26px;
+    padding: 0 9px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: #fff;
+    font-size: 8px
+}
+
+.legacy-dashboard .more-team {
+    width: 26px;
+    height: 26px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    background: #fff
+}
+
+.legacy-dashboard .recruit-switch {
+    width: 100%;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    font-size: 7.5px
+}
+
+.legacy-dashboard .recruit-switch input {
+    position: absolute;
+    opacity: 0
+}
+
+.legacy-dashboard .recruit-switch span {
+    width: 30px;
+    height: 17px;
+    border-radius: 999px;
+    background: #ff7434;
+    position: relative
+}
+
+.legacy-dashboard .recruit-switch span::after {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #fff;
+    right: 2px;
+    top: 2px
+}
+
+.legacy-dashboard .members-section {
+    margin-top: 12px
+}
+
+.legacy-dashboard .section-title {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 8px
+}
+
+.legacy-dashboard .section-title h2,.legacy-dashboard 
+.applicant-head h2 {
+    font: 700 13px/18px var(--font-head);
+    margin: 0
+}
+
+.legacy-dashboard .section-title span {
+    height: 18px;
+    padding: 0 7px;
+    border-radius: 999px;
+    background: #fff0e7;
+    color: #dd5d29;
+    font-size: 7.5px;
+    display: grid;
+    place-items: center
+}
+
+.legacy-dashboard .members-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px
+}
+
+.legacy-dashboard .member-card {
+    height: 86px;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    background: #fff
+}
+
+.legacy-dashboard .member-card__head {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.legacy-dashboard .initial {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    flex: none;
+    font-size: 8.5px;
+    font-weight: 700
+}
+
+.legacy-dashboard .initial--orange {
+    background: #fff0e6;
+    color: #d56b43
+}
+
+.legacy-dashboard .initial--pink {
+    background: #f6ebf3;
+    color: #a57896
+}
+
+.legacy-dashboard .initial--green {
+    background: #e4f5e9;
+    color: #629c72
+}
+
+.legacy-dashboard .initial--coral {
+    background: #fde5de;
+    color: #d66b50
+}
+
+.legacy-dashboard .member-card__head div {
+    display: flex;
+    flex-direction: column
+}
+
+.legacy-dashboard .member-card__head strong {
+    font-size: 9px
+}
+
+.legacy-dashboard .member-card__head small {
+    font-size: 7px;
+    color: #777
+}
+
+.legacy-dashboard .member-chips {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px
+}
+
+.legacy-dashboard .member-chips span {
+    padding: 4px 7px;
+    border-radius: 999px;
+    background: #fff1e8;
+    color: #b66c3a;
+    font-size: 7.5px
+}
+
+.legacy-dashboard .open-slots {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 10px
+}
+
+.legacy-dashboard .slot-card {
+    height: 83px;
+    padding: 11px;
+    border: 1.5px dashed #ffc0a1;
+    border-radius: 12px;
+    background: #fff9f5;
+    display: grid;
+    grid-template-columns: 27px 1fr
+}
+
+.legacy-dashboard .slot-card button {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #fff1e8;
+    color: #df6733;
+    font-size: 16px
+}
+
+.legacy-dashboard .slot-card div {
+    display: flex;
+    flex-direction: column
+}
+
+.legacy-dashboard .slot-card strong {
+    font-size: 8.5px
+}
+
+.legacy-dashboard .slot-card small {
+    font-size: 7.5px;
+    color: #777
+}
+
+.legacy-dashboard .slot-card a {
+    grid-column: 2;
+    height: 24px;
+    width: 82px;
+    margin-top: 5px;
+    border-radius: 6px;
+    background: #ed682d;
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 7.5px
+}
+
+.legacy-dashboard .applications-section {
+    margin-top: 14px
+}
+
+.legacy-dashboard .applicant-head {
+    margin-bottom: 7px
+}
+
+.legacy-dashboard .applicant-head h2 {
+    display: flex;
+    align-items: center;
+    gap: 6px
+}
+
+.legacy-dashboard .applicant-head .ico {
+    width: 13px;
+    height: 13px
+}
+
+.legacy-dashboard .applicant-toolbar {
+    height: 38px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px
+}
+
+.legacy-dashboard .applicant-tabs {
+    display: flex;
+    gap: 5px
+}
+
+.legacy-dashboard .applicant-tabs button {
+    height: 24px;
+    padding: 0 8px;
+    border: 0;
+    border-radius: 999px;
+    background: #fff4ea;
+    color: #777;
+    font-size: 7.5px
+}
+
+.legacy-dashboard .applicant-tabs button.is-active {
+    background: #f07a3a;
+    color: #fff
+}
+
+.legacy-dashboard .applicant-search {
+    height: 30px;
+    width: 210px;
+    margin-left: auto;
+    padding: 0 7px;
+    border: 1px solid #eee;
+    border-radius: 7px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    gap: 5px
+}
+
+.legacy-dashboard .applicant-search .ico {
+    width: 12px;
+    height: 12px;
+    color: #777
+}
+
+.legacy-dashboard .applicant-search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    font-size: 7.5px
+}
+
+.legacy-dashboard .filter-applicant {
+    height: 30px;
+    padding: 0 8px;
+    border: 1px solid #eee;
+    border-radius: 7px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 7.5px
+}
+
+.legacy-dashboard .filter-applicant .ico {
+    width: 12px;
+    height: 12px
+}
+
+.legacy-dashboard .applicant-card {
+    min-height: 112px;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    background: #fff;
+    display: grid;
+    grid-template-columns: 42px 1fr 210px;
+    gap: 9px
+}
+
+.legacy-dashboard .applicant-card>.initial {
+    width: 42px;
+    height: 42px
+}
+
+.legacy-dashboard .applicant-info {
+    min-width: 0
+}
+
+.legacy-dashboard .applicant-name {
+    display: flex;
+    align-items: center;
+    gap: 7px
+}
+
+.legacy-dashboard .applicant-name strong {
+    font-size: 9.5px
+}
+
+.legacy-dashboard .applicant-name span {
+    height: 17px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: #fff3d8;
+    color: #a77a36;
+    font-size: 7px
+}
+
+.legacy-dashboard .applicant-info>small {
+    display: block;
+    font-size: 7.5px;
+    color: #777;
+    margin: 2px 0
+}
+
+.legacy-dashboard .applicant-info p {
+    font-size: 7.5px;
+    line-height: 12px;
+    margin: 4px 0
+}
+
+.legacy-dashboard .applicant-chips {
+    display: flex;
+    gap: 5px
+}
+
+.legacy-dashboard .applicant-chips span {
+    height: 18px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: #fff4ec;
+    color: #777;
+    font-size: 7px;
+    display: grid;
+    place-items: center
+}
+
+.legacy-dashboard .applicant-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end
+}
+
+.legacy-dashboard .applicant-side>p {
+    font-size: 7.5px;
+    margin: 0
+}
+
+.legacy-dashboard .applicant-side>p b {
+    margin-left: 5px;
+    padding: 2px 5px;
+    border-radius: 999px;
+    background: #fff1dc;
+    color: #b7773a;
+    font-size: 7px
+}
+
+.legacy-dashboard .applicant-links {
+    display: flex;
+    gap: 7px;
+    margin: 15px 0
+}
+
+.legacy-dashboard .applicant-links a {
+    font-size: 7.5px;
+    color: #ef6b34;
+    text-decoration: underline
+}
+
+.legacy-dashboard .applicant-actions {
+    display: flex;
+    gap: 6px
+}
+
+.legacy-dashboard .applicant-actions button {
+    height: 27px;
+    padding: 0 11px;
+    border-radius: 7px;
+    font-size: 7.5px
+}
+
+.legacy-dashboard .reject-applicant {
+    border: 1px solid #eee;
+    background: #fff;
+    color: #777
+}
+
+.legacy-dashboard .accept-applicant {
+    border: 0;
+    background: #ed682d;
+    color: #fff
+}
+
+@media(max-width:1023px) {
+    .legacy-dashboard .team-tabs {
+        justify-content: flex-start;
+        margin: 10px 0
+    }
+
+    .legacy-dashboard .team-overview__main {
+        grid-template-columns: 62px 1fr
+    }
+
+    .legacy-dashboard .team-overview__actions {
+        grid-column: 1/-1
+    }
+
+    .legacy-dashboard .members-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media(max-width:640px) {
+    .legacy-dashboard .team-page .main {
+        padding: 0 16px
+    }
+
+    .legacy-dashboard .team-tabs {
+        overflow-x: auto
+    }
+
+    .legacy-dashboard .team-tab {
+        white-space: nowrap
+    }
+
+    .legacy-dashboard .team-overview__competition {
+        align-items: flex-start;
+        gap: 6px
+    }
+
+    .legacy-dashboard .team-overview__main {
+        grid-template-columns: 52px 1fr
+    }
+
+    .legacy-dashboard .team-logo {
+        width: 52px;
+        height: 52px
+    }
+
+    .legacy-dashboard .team-overview__actions {
+        justify-content: flex-start
+    }
+
+    .legacy-dashboard .members-grid,.legacy-dashboard 
+    .open-slots {
+        grid-template-columns: 1fr
+    }
+
+    .legacy-dashboard .applicant-toolbar {
+        height: auto;
+        flex-wrap: wrap
+    }
+
+    .legacy-dashboard .applicant-tabs {
+        overflow-x: auto
+    }
+
+    .legacy-dashboard .applicant-search {
+        margin-left: 0;
+        width: 100%
+    }
+
+    .legacy-dashboard .applicant-card {
+        grid-template-columns: 42px 1fr
+    }
+
+    .legacy-dashboard .applicant-side {
+        grid-column: 1/-1;
+        align-items: flex-start
+    }
+
+    .legacy-dashboard .team-overview__competition b:last-child {
+        display: none
+    }
+}
+
+/* Desktop normalization for Tim Saya */
+@media (min-width:841px) {
+    .legacy-dashboard:has(.team-page) .sidebar {
+        transform: none !important
+    }
+
+    .legacy-dashboard:has(.team-page) .scrim {
+        display: none !important
+    }
+
+    .legacy-dashboard:has(.team-page) .menu-btn {
+        display: none !important
+    }
+
+    .legacy-dashboard:has(.team-page) .team-page {
+        margin-left: 240px
+    }
+
+    .legacy-dashboard:has(.team-page) .team-page .topbar {
+        padding-top: 42px;
+        padding-bottom: 28px
+    }
+
+    .legacy-dashboard:has(.team-page) .team-page .search {
+        order: initial;
+        width: 398px;
+        flex: 0 1 398px
+    }
+
+    .legacy-dashboard:has(.team-page) .team-page .user {
+        margin-left: 0
+    }
+
+    .legacy-dashboard:has(.team-page) .team-shell {
+        padding-top: 12px
+    }
+}
+
+@media (min-width:1024px) {
+    .legacy-dashboard:has(.team-page) .team-page .main {
+        max-width: 1040px;
+        padding: 0 32px
+    }
+
+    .legacy-dashboard:has(.team-page) .team-tabs {
+        margin: -38px 0 12px
+    }
+
+    .legacy-dashboard:has(.team-page) .team-overview {
+        min-height: 170px
+    }
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Your Account — Synchro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/onboarding.css" />
+  </head>
+  <body>
+    <main class="page-wrapper" data-node-id="253:1354">
+      <section class="register-card" aria-labelledby="register-title" data-node-id="208:3466">
+        <a class="back-link" href="login.html" aria-label="Kembali">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5"/>
+            <path d="M12 19l-7-7 7-7"/>
+          </svg>
+        </a>
+        <header class="register-header" data-node-id="208:3467">
+          <h1 id="register-title" class="card-title" data-node-id="208:3468">
+            Create Your Account
+          </h1>
+          <p class="register-subtitle" data-node-id="208:3469">
+            Temukan tim dan kompetisi terbaikmu
+          </p>
+          <div class="progress-wrap" data-node-id="208:3470">
+            <div
+              class="progress-bar"
+              role="progressbar"
+              aria-label="Langkah 1 dari 5"
+              aria-valuenow="1"
+              aria-valuemin="1"
+              aria-valuemax="5"
+              data-node-id="208:3471"
+            >
+              <span class="progress-step is-active" data-node-id="208:3472"></span>
+              <span class="progress-step" data-node-id="208:3473"></span>
+              <span class="progress-step" data-node-id="208:3474"></span>
+              <span class="progress-step" data-node-id="208:3475"></span>
+              <span class="progress-step" data-node-id="208:3476"></span>
+            </div>
+          </div>
+        </header>
+
+        <form id="register-form" class="register-form" novalidate data-node-id="208:3477">
+          <div class="field-group" data-node-id="208:3478">
+            <label for="full-name" class="field-label" data-node-id="208:3480">
+              Nama Lengkap
+            </label>
+            <input
+              id="full-name"
+              name="full_name"
+              type="text"
+              class="field-input"
+              placeholder="Contoh: Aditya Agung Nugroho"
+              autocomplete="name"
+              required
+              data-node-id="208:3481"
+            />
+          </div>
+
+          <div class="field-group" data-node-id="208:3484">
+            <label for="university-email" class="field-label" data-node-id="208:3486">
+              Email Universitas
+            </label>
+            <input
+              id="university-email"
+              name="university_email"
+              type="email"
+              class="field-input"
+              placeholder="Contoh: adityaagung@student.upnjatim.ac.id"
+              autocomplete="email"
+              required
+              data-node-id="208:3487"
+            />
+          </div>
+
+          <div class="field-group" data-node-id="208:3490">
+            <label for="password" class="field-label" data-node-id="208:3492">
+              Buat Password
+            </label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              class="field-input"
+              placeholder="Minimal 8 karakter dengan huruf &amp; angka"
+              autocomplete="new-password"
+              required
+              data-node-id="208:3493"
+            />
+          </div>
+
+          <div class="field-group" data-node-id="208:3496">
+            <label for="confirm-password" class="field-label" data-node-id="208:3498">
+              Konfirmasi Password
+            </label>
+            <input
+              id="confirm-password"
+              name="confirm_password"
+              type="password"
+              class="field-input"
+              placeholder="Ulangi password di atas"
+              autocomplete="new-password"
+              required
+              data-node-id="208:3499"
+            />
+          </div>
+
+          <div class="register-actions" data-node-id="208:3502">
+            <button type="submit" id="register-submit-btn" class="btn-primary-register" data-node-id="208:3510">
+              Daftar
+            </button>
+
+            <div class="oauth-col" data-node-id="208:3503">
+              <span class="oauth-caption" data-node-id="208:3505">atau daftar melalui</span>
+              <button type="button" id="google-register-btn" class="btn-google" data-node-id="208:3506">
+                <img
+                  src="assets/icon-google.svg"
+                  width="16"
+                  height="16"
+                  alt=""
+                  class="google-icon"
+                  data-node-id="208:3507"
+                />
+                <span class="btn-google-label" data-node-id="208:3509">Google</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="legal-wrap" data-node-id="208:3512">
+            <p class="legal-text" data-node-id="208:3513">
+              Dengan masuk, kamu menyetujui
+              <a href="#ketentuan" class="legal-link" data-legal="Ketentuan Layanan">Ketentuan Layanan</a>
+              dan
+              <a href="#privasi" class="legal-link" data-legal="Kebijakan Privasi">Kebijakan Privasi</a>.
+            </p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="js/onboarding.js"></script>
+  </body>
+</html>

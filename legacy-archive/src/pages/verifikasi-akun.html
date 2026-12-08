@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verifikasi Akunmu — Synchro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="onboarding.css" />
+  </head>
+  <body>
+    <main class="page-wrapper" data-node-id="253:1358">
+      <section class="verify-card" aria-labelledby="verify-title" data-node-id="208:3515">
+        <a class="back-link" href="buat-akun.html" aria-label="Kembali">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5"/>
+            <path d="M12 19l-7-7 7-7"/>
+          </svg>
+        </a>
+        <header class="verify-header" data-node-id="208:3516">
+          <h1 id="verify-title" class="card-title" data-node-id="208:3517">
+            Verifikasi Akunmu
+          </h1>
+          <div class="verify-progress-wrap" data-node-id="208:3518">
+            <div
+              class="progress-bar"
+              role="progressbar"
+              aria-label="Langkah 2 dari 5"
+              aria-valuenow="2"
+              aria-valuemin="1"
+              aria-valuemax="5"
+              data-node-id="208:3519"
+            >
+              <span class="progress-step is-active" data-node-id="208:3520"></span>
+              <span class="progress-step is-active" data-node-id="208:3521"></span>
+              <span class="progress-step" data-node-id="208:3522"></span>
+              <span class="progress-step" data-node-id="208:3523"></span>
+              <span class="progress-step" data-node-id="208:3524"></span>
+            </div>
+          </div>
+        </header>
+
+        <div class="verify-instruction-wrap" data-node-id="208:3525">
+          <p class="verify-instruction" data-node-id="208:3526">
+            Kami telah mengirim kode 6 digit ke
+            <strong id="verify-email-display" class="verify-email">nama@student.univ.ac.id</strong>.<br />
+            Masukkan kode di bawah untuk melanjutkan.
+          </p>
+        </div>
+
+        <form id="verify-form" class="verify-form" novalidate>
+          <div class="otp-section" data-node-id="208:3527">
+            <label for="otp-1" class="otp-label" data-node-id="208:3529">
+              Kode Verifikasi 6 Digit
+            </label>
+            <div class="otp-inputs" role="group" aria-label="Kode Verifikasi 6 Digit" data-node-id="208:3530">
+              <input
+                id="otp-1"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="1"
+                class="otp-input"
+                value="4"
+                placeholder="·"
+                aria-label="Digit 1"
+                autocomplete="one-time-code"
+                data-node-id="208:3531"
+              />
+              <input
+                id="otp-2"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="1"
+                class="otp-input"
+                value="8"
+                placeholder="·"
+                aria-label="Digit 2"
+                data-node-id="208:3534"
+              />
+              <input
+                id="otp-3"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="1"
+                class="otp-input"
+                value="2"
+                placeholder="·"
+                aria-label="Digit 3"
+                data-node-id="208:3537"
+              />
+              <input
+                id="otp-4"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="1"
+                class="otp-input"
+                placeholder="·"
+                aria-label="Digit 4"
+                data-node-id="208:3540"
+              />
+              <input
+                id="otp-5"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="1"
+                class="otp-input"
+                placeholder="·"
+                aria-label="Digit 5"
+                data-node-id="208:3543"
+              />
+              <input
+                id="otp-6"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="1"
+                class="otp-input"
+                placeholder="·"
+                aria-label="Digit 6"
+                data-node-id="208:3546"
+              />
+            </div>
+          </div>
+
+          <div class="resend-section" data-node-id="208:3549">
+            <p class="resend-prompt" data-node-id="208:3551">Tidak menerima kode?</p>
+            <button type="button" id="resend-code-btn" class="resend-btn" data-node-id="208:3553">
+              Kirim ulang kode
+            </button>
+          </div>
+
+          <button type="submit" id="verify-submit-btn" class="btn-verify" data-node-id="208:3557">
+            Verifikasi
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="onboarding.js"></script>
+  </body>
+</html>

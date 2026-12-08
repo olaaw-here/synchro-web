@@ -1,0 +1,1121 @@
+.recruitment-page {
+    background: #fff8f5;
+}
+
+.recruitment-shell {
+    padding: 8px 0 48px
+}
+
+.recruitment-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px
+}
+
+.recruitment-heading h1 {
+    font: 700 25px/32px var(--font-head);
+    letter-spacing: -.5px
+}
+
+.recruitment-heading p {
+    max-width: 560px;
+    font-size: 11px;
+    line-height: 16px;
+    color: #7a746f
+}
+
+.create-team-button {
+    height: 42px;
+    padding: 0 8px 0 16px;
+    border-radius: 999px;
+    background: var(--orange);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap
+}
+
+.create-team-button span {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--orange);
+    display: grid;
+    place-items: center;
+    font-size: 19px
+}
+
+.filter-panel {
+    padding: 17px 16px 14px;
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, .86);
+    border: 1px solid #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 5px rgba(35, 30, 27, .04)
+}
+
+.filter-fields {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px
+}
+
+.filter-fields label {
+    height: 38px;
+    padding: 0 9px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: #fff
+}
+
+.filter-fields .ico {
+    width: 14px;
+    height: 14px;
+    color: #888
+}
+
+.filter-fields select {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font-size: 10px;
+    color: #555
+}
+
+.filter-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 10px
+}
+
+.filter-summary p {
+    font-size: 9px;
+    color: #777
+}
+
+.filter-chip {
+    height: 22px;
+    border-radius: 999px;
+    padding: 0 8px;
+    margin-left: 5px;
+    color: #fff;
+    font-size: 8.5px
+}
+
+.filter-chip--orange {
+    background: #ff7540
+}
+
+.filter-chip--red {
+    background: #d94322
+}
+
+.filter-actions {
+    display: flex;
+    gap: 8px
+}
+
+.filter-action {
+    height: 31px;
+    border-radius: 999px;
+    padding: 0 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 9px;
+    font-weight: 600
+}
+
+.filter-action .ico {
+    width: 12px;
+    height: 12px
+}
+
+.filter-action--reset {
+    border: 1px solid #eee;
+    background: #fff;
+    color: #777
+}
+
+.filter-action--apply {
+    border: 1px solid #ffccaf;
+    background: #fff2ea;
+    color: #d94f12
+}
+
+.recruitment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px
+}
+
+.recruitment-card {
+    min-height: 210px;
+    padding: 17px 18px;
+    border: 1px solid #dedad3;
+    border-radius: 18px;
+    background: #fff
+}
+
+.recruitment-card__person {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #ebe7e1
+}
+
+.recruitment-card__person img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    object-fit: cover
+}
+
+.recruitment-card__identity {
+    display: flex;
+    flex-direction: column;
+    min-width: 0
+}
+
+.recruitment-card__identity strong {
+    font: 700 8.5px/13px var(--font-team)
+}
+
+.recruitment-card__identity small {
+    font-size: 7px;
+    color: #777
+}
+
+.recruitment-card__slots {
+    margin-left: auto;
+    padding-left: 8px;
+    border-left: 2px solid var(--orange);
+    font-size: 8px;
+    font-weight: 700
+}
+
+.recruitment-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 10px 0 2px;
+    color: var(--orange);
+    font: 700 11.5px/16px var(--font-team)
+}
+
+.recruitment-card h3 .ico {
+    width: 14px;
+    height: 14px
+}
+
+.recruitment-team-name {
+    font-size: 9.5px;
+    color: #666;
+    margin: 0 0 8px
+}
+
+.recruitment-card__role-label {
+    display: block;
+    font-size: 8.5px;
+    color: #777;
+    margin-bottom: 5px
+}
+
+.recruitment-chips {
+    display: flex;
+    gap: 6px
+}
+
+.recruitment-chips span {
+    padding: 5px 7px;
+    border-radius: 7px;
+    background: #ffe8d9;
+    color: #dc5308;
+    font-size: 8px;
+    font-weight: 600
+}
+
+.recruitment-deadline {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 9px 0;
+    font-size: 8.5px;
+    color: #777
+}
+
+.recruitment-deadline .ico {
+    width: 13px;
+    height: 13px
+}
+
+.recruitment-actions {
+    display: flex;
+    gap: 8px
+}
+
+.recruitment-join {
+    flex: 1;
+    height: 35px;
+    border-radius: 8px;
+    background: var(--orange);
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700
+}
+
+.recruitment-join.is-sent {
+    background: #777
+}
+
+.recruitment-save {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff
+}
+
+.recruitment-save.is-saved {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: #fff
+}
+
+.recruitment-save .ico {
+    width: 13px;
+    height: 13px
+}
+
+.recruitment-empty {
+    text-align: center;
+    padding: 48px;
+    color: var(--muted)
+}
+
+@media(max-width:1180px) {
+    .recruitment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@media(max-width:1023px) {
+    .recruitment-shell {
+        padding-top: 20px
+    }
+
+    .filter-fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@media(max-width:640px) {
+    .recruitment-page .main {
+        padding: 0 16px
+    }
+
+    .recruitment-heading {
+        align-items: flex-start
+    }
+
+    .recruitment-heading p {
+        max-width: 240px
+    }
+
+    .create-team-button {
+        height: 38px;
+        padding-left: 12px
+    }
+
+    .filter-fields {
+        grid-template-columns: 1fr
+    }
+
+    .filter-summary {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .recruitment-grid {
+        grid-template-columns: 1fr
+    }
+
+    .recruitment-card {
+        min-height: 220px
+    }
+}
+
+/* Modal kirim lamaran — node 253:1494 */
+.application-modal[hidden] {
+    display: none
+}
+
+.application-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px
+}
+
+.application-modal__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(33, 30, 28, .15);
+    backdrop-filter: blur(2px)
+}
+
+.application-card {
+    position: relative;
+    z-index: 1;
+    width: 560px;
+    max-width: calc(100vw - 48px);
+    padding: 24px 24px 20px;
+    background: rgba(255, 255, 255, .78);
+    border: 1.5px solid #5b4be6;
+    border-radius: 16px;
+    box-shadow: 0 18px 50px rgba(35, 30, 27, .18);
+    display: flex;
+    flex-direction: column;
+    align-items: center
+}
+
+.application-card h2 {
+    align-self: flex-start;
+    margin: 0 0 14px;
+    font: 600 15px/20px var(--font-head);
+    color: #24568d
+}
+
+.application-team {
+    width: 330px;
+    max-width: 100%;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    box-shadow: 0 5px 12px rgba(35, 30, 27, .12)
+}
+
+.application-team__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee
+}
+
+.application-team__person {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.application-team__person img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover
+}
+
+.application-team__person div {
+    display: flex;
+    flex-direction: column
+}
+
+.application-team__person strong {
+    font-size: 9px
+}
+
+.application-team__person small {
+    font-size: 7px;
+    color: #777
+}
+
+.application-team__head>span {
+    padding-left: 7px;
+    border-left: 1px solid #ddd;
+    font-size: 7.5px;
+    font-weight: 700
+}
+
+.application-team__competition {
+    margin: 7px 0;
+    padding: 7px;
+    border: 1px solid #eee;
+    border-radius: 7px
+}
+
+.application-team__competition p {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 5px;
+    font-size: 7.5px
+}
+
+.application-team__competition strong {
+    color: #777
+}
+
+.application-team__competition span {
+    font-size: 10px;
+    font-weight: 700
+}
+
+.application-team__competition mark {
+    display: block;
+    width: max-content;
+    margin-left: auto;
+    margin-top: -19px;
+    padding: 2px 6px;
+    border-radius: 999px;
+    background: #ffe5dc;
+    color: #e95c2d;
+    font-size: 7px
+}
+
+.application-team__meta {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin: 8px 0
+}
+
+.application-team__meta p {
+    margin: 0;
+    font-size: 7.5px;
+    color: #777
+}
+
+.application-team__meta strong {
+    color: #444
+}
+
+.application-roles {
+    border: 0;
+    padding: 0;
+    margin: 8px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px
+}
+
+.application-roles legend {
+    width: 100%;
+    font-size: 8px;
+    color: #777;
+    margin-bottom: 6px
+}
+
+.application-roles label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 8px
+}
+
+.application-roles input {
+    accent-color: var(--orange);
+    width: 10px;
+    height: 10px
+}
+
+.application-roles label:first-of-type span {
+    color: #db5a24
+}
+
+.application-note {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 7.5px;
+    color: #777
+}
+
+.application-note textarea {
+    resize: vertical;
+    min-height: 56px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    padding: 8px;
+    font: 9px var(--font-body);
+    outline: none
+}
+
+.application-note textarea:focus {
+    border-color: var(--orange)
+}
+
+.application-actions {
+    display: flex;
+    gap: 7px;
+    margin-top: 10px
+}
+
+.application-actions button {
+    height: 34px;
+    border-radius: 7px;
+    font-size: 8.5px;
+    font-weight: 700
+}
+
+.application-submit {
+    flex: 1;
+    background: var(--orange);
+    color: #fff
+}
+
+.application-cancel {
+    width: 55px;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #777
+}
+
+@media(max-width:640px) {
+    .application-modal {
+        padding: 12px
+    }
+
+    .application-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 18px 12px
+    }
+
+    .application-team {
+        width: 100%
+    }
+}
+
+/* Modal Buat Tim Baru — node 352:148 */
+.team-wizard-modal[hidden] {
+    display: none
+}
+
+.team-wizard-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 110;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px
+}
+
+.team-wizard-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(35, 30, 27, .09);
+    backdrop-filter: blur(.5px)
+}
+
+.team-wizard {
+    position: relative;
+    z-index: 1;
+    width: 520px;
+    max-width: calc(100vw - 48px);
+    background: #fff;
+    border: 1.5px solid #5b54c9;
+    border-radius: 10px;
+    box-shadow: 0 16px 40px rgba(35, 30, 27, .14);
+    overflow: hidden
+}
+
+.team-wizard__header {
+    height: 78px;
+    padding: 18px 20px 12px;
+    border-bottom: 1px solid #f1eee9;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between
+}
+
+.team-wizard__title {
+    display: flex;
+    gap: 9px
+}
+
+.team-wizard__icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff0e9;
+    color: #e85d28;
+    display: grid;
+    place-items: center;
+    font-size: 16px
+}
+
+.team-wizard__title h2 {
+    font: 700 14px/18px var(--font-head);
+    margin: 0
+}
+
+.team-wizard__title p {
+    font-size: 8px;
+    line-height: 12px;
+    color: #777;
+    margin: 3px 0 0
+}
+
+.team-wizard__close {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #f5f5f3;
+    color: #777;
+    font-size: 16px
+}
+
+.team-wizard__progress {
+    height: 60px;
+    margin: 0 20px;
+    border-bottom: 1px solid #eee;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: end
+}
+
+.team-wizard__progress>div {
+    height: 42px;
+    position: relative;
+    text-align: center;
+    font-size: 8px;
+    color: #aaa
+}
+
+.team-wizard__progress>div:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: calc(50% + 10px);
+    right: -50%;
+    bottom: 16px;
+    border-top: 1px solid #ddd
+}
+
+.team-wizard__progress span {
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #eee;
+    color: #777;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 4px;
+    position: relative;
+    z-index: 1;
+    font-size: 8px
+}
+
+.team-wizard__progress small {
+    display: block
+}
+
+.team-wizard__progress .is-active {
+    color: #777
+}
+
+.team-wizard__progress .is-active span {
+    background: #ff7540;
+    color: #fff
+}
+
+.team-wizard__body {
+    padding: 11px 20px 10px
+}
+
+.team-wizard__body {
+    position: relative
+}
+
+.team-wizard__search {
+    width: calc(100% - 116px);
+    height: 32px;
+    padding: 0 8px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    gap: 6px
+}
+
+.team-wizard__search .ico {
+    width: 12px;
+    height: 12px;
+    color: #777
+}
+
+.team-wizard__search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    font-size: 8px
+}
+
+.team-wizard__filter {
+    position: absolute;
+    right: 20px;
+    top: 11px;
+    height: 32px;
+    padding: 0 9px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: #fff;
+    color: #777;
+    font-size: 8px
+}
+
+.team-wizard__competitions {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 8px
+}
+
+.team-choice {
+    min-height: 56px;
+    padding: 7px 8px;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    display: grid;
+    grid-template-columns: 44px 1fr 38px;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer
+}
+
+.team-choice input {
+    position: absolute;
+    opacity: 0
+}
+
+.team-choice.is-selected {
+    border-color: #ff9364;
+    background: #fffaf7
+}
+
+.team-choice img,
+.team-choice__logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 7px;
+    object-fit: cover
+}
+
+.team-choice__logo {
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font: 700 14px var(--font-head)
+}
+
+.team-choice__logo--blue {
+    background: linear-gradient(135deg, #9aa9c8, #eef1f7)
+}
+
+.team-choice__logo--green {
+    background: linear-gradient(135deg, #9fcfcb, #eef8f5)
+}
+
+.team-choice__logo--gray {
+    background: #eff1f4;
+    color: #777
+}
+
+.team-choice__logo .ico {
+    width: 16px;
+    height: 16px
+}
+
+.team-choice div {
+    display: flex;
+    flex-direction: column;
+    min-width: 0
+}
+
+.team-choice strong {
+    font-size: 8.5px;
+    line-height: 12px
+}
+
+.team-choice span {
+    font-size: 7px;
+    color: #777
+}
+
+.team-choice small {
+    font-size: 6.5px;
+    color: #999
+}
+
+.team-choice mark {
+    justify-self: end;
+    min-width: 32px;
+    height: 17px;
+    padding: 0 5px;
+    border-radius: 999px;
+    background: #eaf7ee;
+    color: #4b9a68;
+    display: grid;
+    place-items: center;
+    font-size: 6.5px
+}
+
+.team-choice:not(.is-selected) mark {
+    background: #fff;
+    color: #777;
+    border: 1px solid #eee
+}
+
+.team-wizard__footer {
+    height: 48px;
+    padding: 8px 20px;
+    border-top: 1px solid #f1eee9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.team-wizard__footer small {
+    font-size: 7px;
+    color: #777
+}
+
+.team-wizard__footer button {
+    height: 28px;
+    padding: 0 10px 0 12px;
+    border-radius: 999px;
+    background: #e45b25;
+    color: #fff;
+    font-size: 8px;
+    font-weight: 700
+}
+
+.team-wizard__footer button span {
+    font-size: 13px;
+    margin-left: 5px
+}
+
+@media(max-width:640px) {
+    .application-modal {
+        padding: 12px
+    }
+
+    .application-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 18px 12px
+    }
+
+    .application-team {
+        width: 100%
+    }
+}
+
+@media(max-width:640px) {
+    .team-wizard-modal {
+        padding: 12px
+    }
+
+    .team-wizard {
+        max-width: 100%;
+        max-height: calc(100vh - 24px);
+        overflow-y: auto
+    }
+
+    .team-wizard__search {
+        width: calc(100% - 100px)
+    }
+
+    .team-choice {
+        grid-template-columns: 38px 1fr 34px
+    }
+
+    .team-choice img,
+    .team-choice__logo {
+        width: 38px;
+        height: 38px
+    }
+}
+
+.team-wizard__progress-native {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap
+}
+
+.team-wizard__progress-wrap {
+    position: relative
+}
+
+.team-detail-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+.team-detail-form>label,
+.team-detail-row label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 8.5px;
+    font-weight: 600
+}
+
+.team-detail-form label>span {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 8.5px;
+    font-weight: 600;
+    color: #555
+}
+
+.team-detail-form input,
+.team-detail-form textarea,
+.team-detail-form select {
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    padding: 8px;
+    font: 8.5px var(--font-body);
+    outline: none
+}
+
+.team-detail-form textarea {
+    min-height: 64px
+}
+
+.team-detail-form select {
+    appearance: auto
+}
+
+.team-role-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px
+}
+
+.team-role-options label {
+    height: 30px;
+    border: 1px solid #eee;
+    border-radius: 7px;
+    padding: 0 7px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 8px;
+    font-weight: 400;
+    color: #555
+}
+
+.team-role-options input {
+    width: auto;
+    height: auto
+}
+
+.team-wizard-back {
+    height: 28px;
+    border: 1px solid #ddd;
+    border-radius: 999px;
+    background: #fff;
+    color: #777;
+    padding: 0 10px;
+    font-size: 8px
+}
+
+.team-wizard-back span {
+    margin-right: 4px
+}
+
+.team-wizard__footer:has(.team-wizard-back) {
+    justify-content: flex-end;
+    gap: 8px
+}
+
+.team-wizard-success {
+    height: 248px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center
+}
+
+.team-wizard-success__icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #eaf7ee;
+    color: #4c9c67;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    margin-bottom: 10px
+}
+
+.team-wizard-success h3 {
+    font: 700 16px/22px var(--font-head);
+    margin: 0
+}
+
+.team-wizard-success p {
+    font-size: 9px;
+    color: #777;
+    margin: 5px 0 0
+}
+
+.team-wizard-success__summary {
+    width: min(300px, 100%);
+    margin-top: 14px;
+    padding: 8px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    text-align: left;
+}
+
+.team-wizard-success__summary div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.team-wizard-success__summary span {
+    font-size: 7.5px;
+    color: #777;
+}
+
+.team-wizard-success__summary strong {
+    font-size: 8.5px;
+}
+
+@media(max-width:640px) {
+
+    .team-detail-row,
+    .team-role-options {
+        grid-template-columns: 1fr
+    }
+}

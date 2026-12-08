@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil Organisasi Siap — Synchro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/onboarding.css">
+  <link rel="stylesheet" href="css/lengkapi-organisasi.css">
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="organization-status-card" aria-labelledby="organization-ready-title">
+      <header class="organization-status-header">
+        <div class="organization-status-icon organization-status-icon--ready"><span>✓</span></div>
+        <h1 id="organization-ready-title" class="card-title">Profil Organisasi Sudah Siap</h1>
+        <p>Organisasi telah terverifikasi dan siap mempublikasikan lomba serta mengelola peserta.</p>
+        <progress class="organization-status-native-progress" max="5" value="5" aria-label="Langkah 5 dari 5">5 dari 5</progress>
+        <div class="organization-progress" aria-hidden="true">
+          <span class="is-active"></span><span class="is-active"></span><span class="is-active"></span><span class="is-active"></span><span class="is-active"></span>
+        </div>
+      </header>
+
+      <section class="organization-status-summary organization-status-summary--ready">
+        <div class="organization-status-row"><img src="assets/icon-organisasi.svg" alt="Logo organisasi"><div><strong>Himpunan Mahasiswa Sistem Informasi</strong><small>Organisasi Terverifikasi</small></div></div>
+        <div class="organization-status-meta"><div><span>Status</span><strong>Terverifikasi</strong></div><div><span>Akses</span><strong>Publikasi Aktif</strong></div></div>
+      </section>
+
+      <div class="organization-status-actions"><a class="organization-continue" href="../organisasi.html">Buka Dasbor Organisasi</a></div>
+    </section>
+  </main>
+  <script src="js/onboarding.js"></script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const name = params.get('name');
+    const type = params.get('type');
+    if (name) document.querySelector('.organization-status-row strong').textContent = name;
+    if (type) document.querySelector('.organization-status-row small').textContent = type + ' · Organisasi Terverifikasi';
+  </script>
+</body>
+</html>

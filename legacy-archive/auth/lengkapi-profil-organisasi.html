@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lengkapi Profil Organisasi — Synchro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/onboarding.css">
+  <link rel="stylesheet" href="css/lengkapi-organisasi.css">
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="organization-profile-card" aria-labelledby="organization-profile-title">
+      <header class="organization-profile-header">
+        <h1 id="organization-profile-title" class="card-title">Lengkapi Profil Organisasi</h1>
+        <p>Isi informasi resmi organisasi agar dapat melalui proses verifikasi.</p>
+        <progress class="organization-progress-native" max="5" value="3" aria-label="Langkah 3 dari 5">3 dari 5</progress>
+        <div class="organization-progress" aria-hidden="true">
+          <span class="is-active"></span><span class="is-active"></span><span class="is-active"></span><span></span><span></span>
+        </div>
+      </header>
+
+      <form id="organization-profile-form" class="organization-profile-form" novalidate>
+        <div class="organization-logo-row">
+          <div>
+            <span class="organization-field-label">Logo Organisasi</span>
+            <p>Unggah logo resmi format PNG/JPG maks. 2 MB</p>
+          </div>
+          <label class="organization-logo-upload" for="organization-logo">
+            <img id="organization-logo-preview" src="assets/icon-organisasi.svg" alt="Logo organisasi">
+            <span>Unggah Logo</span>
+          </label>
+          <input id="organization-logo" type="file" accept="image/png,image/jpeg" hidden>
+        </div>
+
+        <div class="organization-fields">
+          <label class="organization-field"><span>Nama Organisasi</span><input id="organization-name" type="text" value="Himpunan Mahasiswa Sistem Informasi" required></label>
+          <label class="organization-field"><span>Jenis Organisasi</span><select id="organization-type"><option>Badan Eksekutif Mahasiswa</option><option>Himpunan Mahasiswa</option><option>Kampus / Universitas</option><option>Komunitas</option><option>Perusahaan / Instansi</option></select></label>
+          <label class="organization-field"><span>Website atau Media Sosial</span><input id="organization-web" type="url" placeholder="https://instagram.com/organisasi"></label>
+          <label class="organization-field"><span>Nomor Kontak</span><input id="organization-phone" type="tel" placeholder="Contoh: 081234567890"></label>
+          <label class="organization-field organization-field--wide"><span>Alamat Organisasi</span><textarea id="organization-address" rows="3" placeholder="Masukkan alamat lengkap organisasi"></textarea></label>
+        </div>
+
+        <div class="organization-document">
+          <div><strong>Dokumen Verifikasi</strong><p>Surat tugas atau SK kepengurusan (PDF, maks. 5 MB)</p></div>
+          <label for="organization-document-file" class="organization-document-upload"><span id="organization-document-name">Pilih dokumen</span><b>Unggah</b></label>
+          <input id="organization-document-file" type="file" accept="application/pdf,image/png,image/jpeg" hidden>
+        </div>
+
+        <div class="organization-actions"><button type="submit" class="organization-continue">Lanjutkan</button><button type="button" class="organization-back" id="organization-back">Kembali</button></div>
+      </form>
+    </section>
+  </main>
+  <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+  <script src="js/lengkapi-organisasi.js"></script>
+</body>
+</html>
