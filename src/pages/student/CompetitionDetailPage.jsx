@@ -23,7 +23,7 @@ export default function CompetitionDetailPage() {
   }
 
   return (
-    <DashboardLayout active="competitions" contentClassName="detail-page">
+    <DashboardLayout active="competitions" contentClassName="bg-[#fff8f5]">
       <main className="relative z-[1]">
         <div className="mx-auto max-w-[1040px] px-8 max-[1023px]:px-4">
           <StudentTopbar searchId="detailSearch" />

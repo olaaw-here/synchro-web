@@ -20,7 +20,7 @@ npm run preview
 
 - Seluruh file lama disimpan utuh di `legacy-archive/`.
 - Sumber kanonik: `auth/` untuk halaman autentikasi, `src/pages/` untuk dashboard.
-- CSS lama tetap dipakai lebih dulu. Tailwind sudah terpasang dan tokennya tersedia, tetapi konversi utility dilakukan bertahap per komponen setelah parity visual.
+- CSS lama sudah dilepas dari `src`. Seluruh tampilan sekarang memakai Tailwind utility + base reset di `src/styles/index.css`; arsip asli tetap utuh di `legacy-archive/`.
 - Tidak ada endpoint API atau business logic baru. Semua data masih mock di `src/services/mocks/`.
 - Penamaan field mengikuti `docs/FRONTEND_VARIABLES.md`: camelCase di komponen/model, snake_case hanya di adapter.
 - Perbedaan UI lama vs dokumen dicatat sebagai `TODO(contract)` dan tidak diubah.
@@ -36,11 +36,15 @@ src/
 ├─ context/         state onboarding
 ├─ hooks/           useToast
 ├─ layouts/         AuthLayout, OnboardingLayout
-├─ pages/           auth, onboarding, student, organization
-├─ routes/          paths + alias FRONTEND_PLAN
-├─ services/mocks/  data mock dari JS lama
-├─ styles/          index.css + legacy CSS terscope
+├─ pages/           auth, onboarding, student, organization (modul TS organisasi)
+├─ routes/          paths + alias FRONTEND_PLAN + RouteGuard placeholder
+├─ services/mocks/  data mock dari JS lama + service mock modul organisasi
+├─ styles/          index.css (token, base reset, utilities)
 └─ utils/           asset map
 ```
 
 Dokumentasi migrasi ada di `docs/migration/`.
+
+- Checklist integrasi modul organisasi: `docs/migration/ORGANIZATION_MODULE_INTEGRATION.md`
+- Status migrasi: `docs/migration/MIGRATION_STATUS.md`
+- Log verifikasi visual: `docs/migration/VISUAL_CHECKS.md`

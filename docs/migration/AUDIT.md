@@ -263,6 +263,8 @@ Sumber kanonik yang saya usulkan adalah `auth/` untuk halaman auth dan `src/page
 - Di `src/` hanya ada satu salinan per konten unik. Nama lama ke nama kanonik dicatat di `ASSET_MANIFEST.md`.
 - Nama serupa yang perlu dibedakan: `login.js` (3 salinan, **`auth/login.js` berbeda** karena redirect), `profil` vs `profil-siap` vs `profil-organisasi-siap`, `verifikasi-akun` vs `verifikasi-organisasi` vs `menunggu-verifikasi-organisasi`, `lengkapi-profil` vs `lengkapi-profil-organisasi`, `style.css` vs `main.css` vs `organisasi.css`, `rekrutmen` vs `tim-saya`.
 
+**Update pasca-parity:** tabel di atas bersifat historis untuk masa audit. Salinan CSS scoped di `src/styles/legacy/` sudah dihapus setelah semua halaman dikonversi ke Tailwind; arsip asli tetap di `legacy-archive/`.
+
 ### 9. Yang belum saya verifikasi
 
 - Tampilan visual semua halaman (belum dirender).

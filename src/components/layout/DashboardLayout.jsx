@@ -1,7 +1,7 @@
 import Sidebar from './Sidebar'
 import { SidebarProvider, useSidebar } from './SidebarProvider'
 
-function Shell({ children, variant, active, contentClassName = '', rootClassName = '', logoVariant = 'dark' }) {
+function Shell({ children, variant, active, contentClassName = '', contentStyle, rootClassName = '', logoVariant = 'dark' }) {
   const { open, collapsed, closeSidebar } = useSidebar()
 
   const shell = (
@@ -21,22 +21,22 @@ function Shell({ children, variant, active, contentClassName = '', rootClassName
           collapsed ? 'ml-[76px] max-[1023px]:ml-0' : 'ml-60 max-[1023px]:ml-0',
         ].join(' ')}
       >
-        <div className={contentClassName}>{children}</div>
+        <div className={['min-h-screen', contentClassName].filter(Boolean).join(' ')} style={contentStyle}>{children}</div>
       </div>
     </div>
   )
 
   return (
-    <div className="legacy-dashboard min-h-screen">
-      {rootClassName ? <div className={rootClassName}>{shell}</div> : shell}
+    <div className={['min-h-screen bg-[linear-gradient(146deg,#FFF5EC_0%,#FBF1F5_50%,#FFEFD1_100%)] font-sans text-[#231e1b] antialiased', rootClassName].filter(Boolean).join(' ')}>
+      {shell}
     </div>
   )
 }
 
-export default function DashboardLayout({ children, variant = 'student', active = 'dashboard', contentClassName, rootClassName, logoVariant = 'dark' }) {
+export default function DashboardLayout({ children, variant = 'student', active = 'dashboard', contentClassName, contentStyle, rootClassName, logoVariant = 'dark' }) {
   return (
     <SidebarProvider>
-      <Shell variant={variant} active={active} contentClassName={contentClassName} rootClassName={rootClassName} logoVariant={logoVariant}>
+      <Shell variant={variant} active={active} contentClassName={contentClassName} contentStyle={contentStyle} rootClassName={rootClassName} logoVariant={logoVariant}>
         {children}
       </Shell>
     </SidebarProvider>

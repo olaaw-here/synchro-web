@@ -53,3 +53,5 @@ Sumber kanonik: `auth/` untuk auth/onboarding, `src/pages/` untuk dashboard.
 | `src/components/organisasi.css` | `src/styles/legacy/organisasi.css` |
 
 CSS di-scope ke `.legacy-auth`, `.legacy-onboarding`, atau `.legacy-dashboard`. Nilai deklarasi tidak diubah. Duplikasi base di `kompetisi.css` dihapus karena `dashboard.css` sudah memuatnya; ini memperbaiki media query sidebar/content di layar kecil.
+
+**Update pasca-parity:** salinan scoped di `src/styles/legacy/` sudah dihapus. Base reset dan background dipindah ke Tailwind (`src/styles/index.css`, layout, dan halaman). File asli tetap tersedia di `legacy-archive/`.

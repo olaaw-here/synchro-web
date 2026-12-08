@@ -5,7 +5,7 @@
 - `legacy-archive/` berisi 152 file lama utuh + `CHECKSUMS.sha256`.
 - Project React + Vite + Tailwind dapat dijalankan (`npm run dev`) dan build (`npm run build`).
 - 20 layar lama sudah dimigrasikan ke route React.
-- Tailwind sudah dipakai untuk utility layout (`min-h-screen`) dan layer `legacy` sudah ditempatkan di bawah `utilities`, sehingga konversi per komponen bisa menimpa CSS lama tanpa `!important`.
+- Tailwind sudah dipakai untuk utility layout (`min-h-screen`). Layer `legacy` tidak dipakai lagi karena CSS lama sudah dilepas; utility Tailwind menjadi satu-satunya sumber styling.
 - Pilot konversi Tailwind selesai untuk `Toast` (dua varian visual) dan `CountUp` (`tabular-nums` + `useCountUp`). CSS legacy toast/counter tetap disimpan sampai verifikasi batch berikutnya.
 - Stepper onboarding dan `FormField` sudah diekstrak: `ProgressStepper`, `OrganizationProgress`, `FormField`. Jumlah langkah dan kelas visual lama dipertahankan.
 - `FormField` dan `OtpInput` sudah dikonversi ke Tailwind. Nilai spacing, warna, radius, font, dan breakpoint mengikuti CSS lama.
@@ -24,11 +24,15 @@
 - `ProfilePage` sudah dikonversi ke Tailwind: heading, photo card, field grid, role chips, description, dan action buttons. Teks mojibake diperbaiki.
 - `OrganizationDashboardPage` sudah dikonversi ke Tailwind: page head, org hero, metrics, verification banner, competition rows, menu opsi, dan CTA. Selector menu tidak lagi bergantung pada class legacy.
 - `CompetitionDetailPage` sudah dikonversi ke Tailwind: back link, detail card, poster, meta grid, deskripsi, CTA daftar/simpan, grid tim, dan footer full-width.
+- 11 file CSS legacy sudah dilepas dari `src/styles/legacy/`; base reset, background layout, dan background halaman dipindah ke Tailwind. Arsip asli tetap di `legacy-archive/`.
+- `RouteGuard` placeholder ditambahkan untuk 8 route dashboard/organisasi tanpa pengecekan sesi/role; menjadi titik integrasi auth berikutnya.
+- Modul organisasi dari frontend lain diintegrasikan di `/organisasi/*` (6 halaman) tanpa mengganti 20 halaman lama. Entry tetap `main.jsx`; `App.tsx`/`main.tsx` modul diarsipkan. Detail dan checklist ada di `ORGANIZATION_MODULE_INTEGRATION.md`.
+- Modul organisasi sudah disesuaikan: route namespace `/organisasi/*`, link sidebar/kartu/back-link, reset input native, drawer mobile, dan dokumen SK berupa tautan.
 - Tiga halaman auth sudah dikonversi ke Tailwind: `LoginPage` (termasuk ilustrasi promo dan mock card), `RegisterPage` (form, progress, oauth, legal), `VerifyAccountPage` (OTP, resend, CTA).
 - Empat halaman onboarding student sudah dikonversi ke Tailwind: `CompleteProfilePage` (avatar + link CV/portofolio), `SpecializationPage` (grid 15 spesialisasi + filter ikon), `RoleTagPage` (banner + tag per spesialisasi), `ProfileReadyPage` (ringkasan profil).
 - Lima halaman onboarding organization sudah dikonversi ke Tailwind: register, verifikasi OTP, lengkapi profil, menunggu verifikasi, dan profil siap. Dokumen verifikasi organisasi memakai **tautan** (`evidenceUrl`), bukan upload.
 - Aturan upload: hanya poster kompetisi yang berupa upload berkas; CV, portofolio, dan dokumen lain berupa tautan.
-- CSS lama terscope per layout: `.legacy-auth`, `.legacy-onboarding`, `.legacy-dashboard`.
+- CSS lama sudah dilepas; base reset dan token Tailwind menjadi sumber tunggal styling.
 - Komponen reusable utama: Icon, Toast, CountUp, OtpInput, CompetitionCard, TeamCard, RecruitmentCard, Sidebar, Topbar, DashboardLayout, footer.
 - Mock data dipindahkan ke `src/services/mocks/` dengan camelCase.
 - Enum dan env mengikuti `FRONTEND_VARIABLES.md`.
@@ -59,13 +63,14 @@
 20. ~~Tailwind halaman auth (`LoginPage`, `RegisterPage`, `VerifyAccountPage`).~~ Selesai; promo login, form register, dan OTP verified desktop/mobile.
 21. ~~Tailwind onboarding student (`CompleteProfilePage`, `SpecializationPage`, `RoleTagPage`, `ProfileReadyPage`).~~ Selesai; avatar/link, grid spesialisasi, tag role, dan ringkasan verified.
 22. ~~Tailwind onboarding organization (`RegisterOrganizationPage`, `VerifyOrganizationPage`, `CompleteOrganizationProfilePage`, `AwaitingVerificationPage`, `OrganizationProfileReadyPage`).~~ Selesai; dokumen verifikasi berupa tautan.
-23. Verifikasi breakpoint menengah 1180/1024/768/640/480.
-24. Lepas CSS legacy per komponen setelah parity final.
-25. Tambahkan route guard placeholder tanpa logika otorisasi.
+23. ~~Verifikasi breakpoint menengah 1180/1024/768/640/480.~~ Selesai; 20 halaman bebas overflow, breakpoint 1024 untuk Tim saya & organisasi diperbaiki.
+24. ~~Lepas CSS legacy per komponen setelah parity final.~~ Selesai; 11 file CSS dihapus, base reset + background dipindah ke Tailwind.
+25. ~~Tambahkan route guard placeholder tanpa logika otorisasi.~~ Selesai; `RouteGuard` membungkus 8 route dashboard/organisasi tanpa redirect.
 26. Integrasi backend/Bob: adapter snake_case, RPC, state auth, dan penyelesaian TODO(contract)/TODO(flow).
+27. ~~Integrasi modul organisasi dari frontend lain.~~ Selesai; 6 halaman di `/organisasi/*`, drawer mobile, link disesuaikan, dokumen SK jadi tautan.
 
 ## Catatan
 
-- Tailwind sudah terpasang, token tema tersedia, Preflight belum diaktifkan agar tidak menimpa reset CSS lama.
-- CSS lama masih menjadi sumber tampilan utama. Ini disengaja sampai setiap komponen diverifikasi.
+- Tailwind sudah terpasang dan token tema tersedia. Preflight tetap nonaktif; reset dasar (box-sizing, margin heading, list, link, button, image, fieldset) ditulis eksplisit di `@layer base`.
+- Seluruh styling berasal dari utility Tailwind dan base reset. File CSS legacy di `src` sudah dihapus; arsip asli tetap di `legacy-archive/`.
 - Smoke test route utama dan build produksi lulus tanpa console error; detail ada di `VISUAL_CHECKS.md`.

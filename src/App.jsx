@@ -21,6 +21,13 @@ import MyTeamPage from '@/pages/student/MyTeamPage'
 import ApplicationsPage from '@/pages/student/ApplicationsPage'
 import ProfilePage from '@/pages/student/ProfilePage'
 import OrganizationDashboardPage from '@/pages/organization/OrganizationDashboardPage'
+import RouteGuard from '@/routes/RouteGuard'
+import { OrganizationDashboardPage as OrganizationModuleDashboardPage } from '@/pages/organization/OrganizationDashboardPage.tsx'
+import { MyCompetitionsPage } from '@/pages/organization/MyCompetitionsPage.tsx'
+import { CompetitionDetailPage as OrganizationCompetitionDetailPage } from '@/pages/organization/CompetitionDetailPage.tsx'
+import { CreateCompetitionPage } from '@/pages/organization/CreateCompetitionPage.tsx'
+import { OrganizationProfilePage } from '@/pages/organization/OrganizationProfilePage.tsx'
+import { OrganizationVerificationPage } from '@/pages/organization/OrganizationVerificationPage.tsx'
 
 function LegacyCompetitionDetailRedirect() {
   const location = useLocation()
@@ -49,19 +56,27 @@ export default function App() {
         <Route path="/menunggu-verifikasi-organisasi" element={<AwaitingVerificationPage />} />
         <Route path="/profil-organisasi-siap" element={<OrganizationProfileReadyPage />} />
 
-        <Route path="/dashboard" element={<DashboardPage />} />
-        <Route path="/kompetisi" element={<CompetitionsPage />} />
-        <Route path="/kompetisi/:id" element={<CompetitionDetailPage />} />
+        <Route path="/dashboard" element={<RouteGuard><DashboardPage /></RouteGuard>} />
+        <Route path="/kompetisi" element={<RouteGuard><CompetitionsPage /></RouteGuard>} />
+        <Route path="/kompetisi/:id" element={<RouteGuard><CompetitionDetailPage /></RouteGuard>} />
         <Route path="/detail-kompetisi" element={<LegacyCompetitionDetailRedirect />} />
-        <Route path="/rekrutmen" element={<FindTeamPage />} />
-        <Route path="/tim-saya" element={<MyTeamPage />} />
-        <Route path="/lamaran" element={<ApplicationsPage />} />
-        <Route path="/profil" element={<ProfilePage />} />
-        <Route path="/organisasi" element={<OrganizationDashboardPage />} />
+        <Route path="/rekrutmen" element={<RouteGuard><FindTeamPage /></RouteGuard>} />
+        <Route path="/tim-saya" element={<RouteGuard><MyTeamPage /></RouteGuard>} />
+        <Route path="/lamaran" element={<RouteGuard><ApplicationsPage /></RouteGuard>} />
+        <Route path="/profil" element={<RouteGuard><ProfilePage /></RouteGuard>} />
+        <Route path="/organisasi" element={<RouteGuard><OrganizationModuleDashboardPage /></RouteGuard>} />
+        <Route path="/organisasi/lomba" element={<RouteGuard><MyCompetitionsPage /></RouteGuard>} />
+        <Route path="/organisasi/lomba/buat" element={<RouteGuard><CreateCompetitionPage /></RouteGuard>} />
+        <Route path="/organisasi/lomba/:id" element={<RouteGuard><OrganizationCompetitionDetailPage /></RouteGuard>} />
+        <Route path="/organisasi/profil" element={<RouteGuard><OrganizationProfilePage /></RouteGuard>} />
+        <Route path="/organisasi/verifikasi" element={<RouteGuard><OrganizationVerificationPage /></RouteGuard>} />
+        {/* TODO(ui): halaman organisasi versi migrasi lama, disimpan sementara untuk perbandingan. */}
+        <Route path="/organisasi/klasik" element={<RouteGuard><OrganizationDashboardPage /></RouteGuard>} />
 
         {/* Alias FRONTEND_PLAN.md: aktif untuk route yang sudah dimigrasikan. */}
         <Route path="/register" element={<Navigate to="/buat-akun" replace />} />
         <Route path="/auth/verify" element={<Navigate to="/verifikasi-akun" replace />} />
+        <Route path="/kompetisi/buat" element={<Navigate to="/organisasi/lomba/buat" replace />} />
         <Route path="/onboarding/student" element={<Navigate to="/lengkapi-profil" replace />} />
         <Route path="/onboarding/student/roles" element={<Navigate to="/tag-role" replace />} />
         <Route path="/onboarding/organization" element={<Navigate to="/lengkapi-profil-organisasi" replace />} />

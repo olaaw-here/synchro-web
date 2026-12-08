@@ -39,8 +39,15 @@ export default function DashboardPage() {
     setSavedTeams((current) => (current.includes(id) ? current.filter((item) => item !== id) : [...current, id]))
   }
 
+  const dashboardBackground = {
+    backgroundImage: `linear-gradient(146deg, rgba(255,245,236,0.86) 0%, rgba(251,241,245,0.82) 50%, rgba(255,239,209,0.86) 100%), url(${assets.group7})`,
+    backgroundRepeat: 'no-repeat',
+    backgroundPosition: 'right 48px',
+    backgroundSize: 'cover, 1040px auto',
+  }
+
   return (
-    <DashboardLayout active="dashboard" logoVariant="orange" contentClassName="dashboard-page">
+    <DashboardLayout active="dashboard" logoVariant="orange" contentStyle={dashboardBackground}>
       <main className="relative z-[1] mx-auto max-w-[1040px] px-8 max-[640px]:px-4">
         <StudentTopbar searchId="searchInput" value={query} onChange={(event) => setQuery(event.target.value)} />
 

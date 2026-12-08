@@ -14,7 +14,7 @@ export default function MyTeamPage() {
   const changeApplicantStatus = (status) => setApplicantStatus(status)
 
   return (
-    <DashboardLayout active="my-team" contentClassName="team-page">
+    <DashboardLayout active="my-team" contentClassName="bg-[#fff8f5]">
       <main className="relative z-[1] mx-auto max-w-[1040px] px-8 max-[640px]:px-4">
         <StudentTopbar searchId="teamSearch" />
 
@@ -24,7 +24,7 @@ export default function MyTeamPage() {
             <p className="text-[10.5px] leading-4 text-[#777]">Kelola anggota tim, status rekrutmen, dan pelamar yang masuk.</p>
           </header>
 
-          <div className="-mt-[38px] mb-3 flex justify-end gap-[6px] max-[1023px]:my-2.5 max-[1023px]:justify-start max-[640px]:overflow-x-auto" role="tablist">
+          <div className="-mt-[38px] mb-3 flex justify-end gap-[6px] max-[1025px]:my-2.5 max-[1025px]:justify-start max-[640px]:overflow-x-auto" role="tablist">
             {[
               ['leader', 'Ketua tim'],
               ['member', 'Anggota tim'],
@@ -52,7 +52,7 @@ export default function MyTeamPage() {
               <p className="flex items-center gap-[5px] text-[8.5px] text-[#777]"><Icon name="clock" className="h-[13px] w-[13px] text-[#c63d24]" /><strong className="text-[#a77735]">Tanggal:</strong> 20 Jan 2027</p>
             </div>
 
-            <div className="grid grid-cols-[62px_1fr_150px] items-center gap-[10px] pt-[10px] max-[1023px]:grid-cols-[62px_1fr] max-[640px]:grid-cols-[52px_1fr]">
+            <div className="grid grid-cols-[62px_1fr_150px] items-center gap-[10px] pt-[10px] max-[1025px]:grid-cols-[62px_1fr] max-[640px]:grid-cols-[52px_1fr]">
               <div className="grid h-[62px] w-[62px] place-items-center rounded-[12px] bg-[linear-gradient(135deg,#1a2f70,#283b9e)] font-display text-[25px] font-bold text-white shadow-[inset_0_0_20px_rgba(255,255,255,0.08)] max-[640px]:h-[52px] max-[640px]:w-[52px]">P</div>
               <div>
                 <h2 className="m-0 flex items-center gap-[7px] font-display text-[14px] font-bold leading-[18px]">Pixel Pioneers <span className="flex items-center gap-[5px] font-sans text-[7.5px] font-semibold leading-3 text-[#4a9a68]"><i className="inline-block h-[5px] w-[5px] rounded-full bg-[#4a9a68]" />Rekrutmen dibuka</span></h2>
@@ -61,7 +61,7 @@ export default function MyTeamPage() {
                 </div>
                 <p className="text-[7.5px] text-[#777]">CP: 0812-3456-7890 <a href="#" className="ml-2 text-[#f06b32] underline">Grup WhatsApp ↗</a></p>
               </div>
-              <div className="flex flex-wrap items-center justify-end gap-[6px] max-[1023px]:col-span-full max-[640px]:justify-start">
+              <div className="flex flex-wrap items-center justify-end gap-[6px] max-[1025px]:col-span-full max-[640px]:justify-start">
                 <button type="button" className="h-[26px] rounded-[7px] border border-[#ddd] bg-white px-[9px] text-[8px]">Edit tim</button>
                 <button type="button" className="h-[26px] w-[26px] rounded-full border border-[#ddd] bg-white text-[11px]" aria-label="Menu lainnya">⋮</button>
                 <label className="flex h-6 w-full items-center justify-end gap-[6px] text-[7.5px]">
@@ -80,7 +80,7 @@ export default function MyTeamPage() {
               <h2 className="m-0 font-display text-[13px] font-bold leading-[18px]">Anggota tim</h2>
               <span className="grid h-[18px] place-items-center rounded-full bg-[#fff0e7] px-[7px] text-[7.5px] text-[#dd5d29]">3 dari 5 slot terisi</span>
             </div>
-            <div className="grid grid-cols-3 gap-[10px] max-[1023px]:grid-cols-2 max-[640px]:grid-cols-1">
+            <div className="grid grid-cols-3 gap-[10px] max-[1025px]:grid-cols-2 max-[640px]:grid-cols-1">
               <article className="h-[86px] rounded-[12px] border border-[#eee] bg-white p-[10px]">
                 <div className="flex items-center gap-2"><span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#fff0e6] text-[8.5px] font-bold text-[#d56b43]">FA</span><div className="flex flex-col"><strong className="text-[9px]">Fiki Ardiansyah</strong><small className="text-[7px] text-[#777]">Ketua tim • Sistem Informasi</small></div></div>
                 <div className="mt-[10px] flex gap-[5px]"><span className="rounded-full bg-[#fff1e8] px-[7px] py-1 text-[7.5px] text-[#b66c3a]">UI Designer</span><span className="rounded-full bg-[#fff1e8] px-[7px] py-1 text-[7.5px] text-[#b66c3a]">Frontend</span></div>

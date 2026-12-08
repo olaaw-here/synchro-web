@@ -1,19 +1,7 @@
-@layer theme, base, legacy, utilities;
+@layer theme, base, utilities;
 
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
-
-@import "./legacy/login.css" layer(legacy);
-@import "./legacy/onboarding.css" layer(legacy);
-@import "./legacy/lengkapi-organisasi.css" layer(legacy);
-@import "./legacy/dashboard.css" layer(legacy);
-@import "./legacy/kompetisi.css" layer(legacy);
-@import "./legacy/detail-kompetisi.css" layer(legacy);
-@import "./legacy/rekrutmen.css" layer(legacy);
-@import "./legacy/tim-saya.css" layer(legacy);
-@import "./legacy/lamaran.css" layer(legacy);
-@import "./legacy/profil.css" layer(legacy);
-@import "./legacy/organisasi.css" layer(legacy);
 
 @theme {
   --color-synchro-orange: #ff5b0a;
@@ -46,35 +34,64 @@
     min-height: 100%;
   }
 
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
   body {
+    margin: 0;
+    font-family: var(--font-sans);
+    color: #231e1b;
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  ul,
+  figure {
     margin: 0;
   }
 
-  .legacy-auth,
-  .legacy-onboarding,
-  .legacy-dashboard {
-    min-height: 100vh;
+  ul {
+    padding: 0;
+    list-style: none;
   }
 
-  /* Native progress pada halaman profil organisasi hanya untuk a11y;
-     tampilan visual memakai .organization-progress. */
-  .legacy-onboarding .organization-progress-native {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
+  fieldset {
+    min-width: 0;
+    margin: 0;
   }
 
-  .legacy-auth *,
-  .legacy-auth *::before,
-  .legacy-auth *::after,
-  .legacy-onboarding *,
-  .legacy-onboarding *::before,
-  .legacy-onboarding *::after,
-  .legacy-dashboard *,
-  .legacy-dashboard *::before,
-  .legacy-dashboard *::after {
-    box-sizing: border-box;
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    border: 0;
+    background: none;
+  }
+
+  input,
+  textarea,
+  select {
+    font: inherit;
+    border: 0;
+    background-color: transparent;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
   }
 }

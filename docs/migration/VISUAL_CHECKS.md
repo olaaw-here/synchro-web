@@ -308,6 +308,90 @@ Computed check:
 - Tidak ada overflow horizontal.
 - Tidak ada console error.
 
+## Sweep Breakpoint Menengah
+
+Semua 20 halaman diuji pada 1180, 1024, 768, 640, dan 480 px memakai iframe selebar viewport untuk memicu media query, lalu dicek `scrollWidth`, elemen yang melewati tepi kanan, dan gambar rusak.
+
+| Width | Hasil |
+|---|---|
+| 1180 | Tidak ada overflow dokumen. Carousel kompetisi & ilustrasi dekoratif tetap terpotong sesuai desain. |
+| 1024 | `MyTeamPage` dan `OrganizationDashboardPage` diperbaiki. |
+| 768 | Tidak ada overflow. Dashboard memakai drawer, carousel menggeser horizontal. |
+| 640 | Tidak ada overflow. |
+| 480 | Tidak ada overflow. |
+
+Perbaikan breakpoint:
+
+- `MyTeamPage`: tab/overview/member grid beralih pada **≤1024px** (sebelumnya tab menimpa deskripsi di 1024).
+- `OrganizationDashboardPage`: header, hero, metrics, banner, dan CTA beralih pada **≤1024px**; hero shrink pada **≤1180px**.
+- Catatan Tailwind v4: `max-[Npx]` berarti `< Npx`, jadi ambang 1024 memakai `max-[1025px]` dan ambang 1180 memakai `max-[1181px]`.
+
+Gambar: tidak ada gambar rusak. Gambar `loading="lazy"` di bawah fold tidak dihitung sebagai rusak setelah menunggu load.
+
+## Pelepasan CSS Legacy
+
+Audit selector menunjukkan hanya wrapper, background halaman, dan `is-active` di blok tersembunyi yang masih tersentuh.
+
+Yang dipindah:
+
+- Base reset baru di `@layer base`: box-sizing, margin heading, list, link, button, input/select/textarea, image, fieldset.
+- Background auth/onboarding/dashboard dipindah ke `AuthLayout`, `OnboardingLayout`, dan root `DashboardLayout`.
+- Background halaman: `#fff8f5` (kompetisi, cari tim, tim saya, detail), `#fff9f5` (profil), gradient (lamaran/organisasi), dan `dashboard-page` (gradient + `group-7.png`) dipindah ke `contentClassName`/`contentStyle`.
+- Konten dashboard diberi `min-h-screen` agar background halaman solid tetap menutup viewport.
+- Kelas `is-active` pada blok tersembunyi dihapus.
+
+Hasil:
+
+- 11 file CSS legacy dihapus dari `src/styles/legacy/`.
+- CSS produksi turun dari ±198 KB menjadi ±74 KB (gzip ±33 KB → ±14 KB).
+- 20 route diperiksa pada 1440×900 dan 390×844: tanpa overflow, tanpa gambar rusak, tanpa console error.
+- `npm run build` berhasil.
+
+## Route Guard Placeholder
+
+- `src/routes/RouteGuard.jsx` mengembalikan `children` tanpa cek sesi/role.
+- Dipakai pada `/dashboard`, `/kompetisi`, `/kompetisi/:id`, `/rekrutmen`, `/tim-saya`, `/lamaran`, `/profil`, `/organisasi`.
+- Route login/onboarding dan alias tidak dibungkus.
+- Dicek: 4 route guard utama tetap merender halaman, tanpa overflow, tanpa console error.
+- `TODO(flow)` menjadi titik integrasi pemeriksaan sesi/role di masa depan.
+
+## Integrasi Modul Organisasi
+
+Entry yang sempat tertimpa sudah dipulihkan:
+
+- `index.html` kembali ke `/src/main.jsx`.
+- `src/App.tsx` dan `src/main.tsx` modul dipindah ke `legacy-archive/friend-organization-app/`.
+- `src/index.css` hanya mengimpor `src/styles/index.css` agar tidak ada dua konfigurasi Tailwind.
+
+Route baru:
+
+| Route | Halaman |
+|---|---|
+| `/organisasi` | Dasbor Organisasi |
+| `/organisasi/lomba` | Lomba Saya |
+| `/organisasi/lomba/buat` | Publikasi Lomba |
+| `/organisasi/lomba/:id` | Detail Lomba Organisasi |
+| `/organisasi/profil` | Profil Organisasi |
+| `/organisasi/verifikasi` | Status Verifikasi |
+| `/organisasi/klasik` | Dasbor organisasi lama (sementara) |
+
+Perbaikan saat integrasi:
+
+- Link sidebar, kartu lomba, banner, CTA, dan back-link diarahkan ke namespace `/organisasi/*`.
+- `NavLink` Dasbor memakai `end` agar tidak ikut aktif di halaman lain.
+- Input/select/textarea mendapat reset `border: 0; background: transparent`; border native hitam hilang.
+- Sidebar organisasi menjadi drawer di mobile + scrim + tombol ☰; desktop tetap sticky.
+- Dokumen SK organisasi memakai `skUrl` + tombol “Buka PDF”, bukan upload.
+- Metric card dan hero responsif pada 1024/390.
+
+Hasil uji:
+
+- 6 halaman organisasi pada 1440×900, 1024×900, 768×900, 640×900, 480×844: tanpa overflow.
+- Mobile drawer: tertutup default, terbuka via ☰, menutup saat menu diklik.
+- Tidak ada gambar rusak dan tidak ada console error.
+- 20 halaman lama tetap tampil setelah entry dipulihkan.
+- `npm run typecheck` dan `npm run build` lulus.
+
 ## Catatan
 
 - Viewport in-app browser saat pengecekan: 800×610 (mobile/tablet).

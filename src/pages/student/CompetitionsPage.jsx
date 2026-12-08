@@ -26,7 +26,7 @@ export default function CompetitionsPage() {
   }, [activeFilter, query])
 
   return (
-    <DashboardLayout active="competitions" contentClassName="competition-page" logoVariant="orange">
+    <DashboardLayout active="competitions" contentClassName="bg-[#fff8f5]" logoVariant="orange">
       <main className="relative z-[1] mx-auto max-w-[1040px] px-8 max-[640px]:px-4">
         <StudentTopbar searchId="competitionSearch" value={query} onChange={(event) => setQuery(event.target.value)} />
 
@@ -44,7 +44,6 @@ export default function CompetitionsPage() {
                 {filters.map((filter) => (
                   <button
                     key={filter.key}
-                    className={activeFilter === filter.key ? 'is-active' : ''}
                     type="button"
                     data-filter={filter.key}
                     role="tab"

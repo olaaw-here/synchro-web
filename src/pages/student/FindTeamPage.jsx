@@ -43,7 +43,7 @@ export default function FindTeamPage() {
   }
 
   return (
-    <DashboardLayout active="find-team" contentClassName="recruitment-page">
+    <DashboardLayout active="find-team" contentClassName="bg-[#fff8f5]">
       <main className="relative z-[1] mx-auto max-w-[1040px] px-8 max-[640px]:px-4">
         <StudentTopbar searchId="recruitmentSearch" value={query} onChange={(event) => setQuery(event.target.value)} />
 

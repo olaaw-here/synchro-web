@@ -43,7 +43,7 @@ export default function ProfilePage() {
   }
 
   return (
-    <DashboardLayout active="profile" contentClassName="profile-page">
+    <DashboardLayout active="profile" contentClassName="bg-[#fff9f5]">
       <main className="relative z-[1] mx-auto max-w-[1040px] px-8 max-[640px]:px-4">
         <StudentTopbar searchId="profileSearch" />
 
