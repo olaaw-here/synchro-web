@@ -11,7 +11,7 @@ export default function VerifyAccountPage() {
   const navigate = useNavigate()
   const { onboarding } = useOnboarding()
   const { message, showToast } = useToast()
-  const [digits, setDigits] = useState(['4', '8', '2', '', '', ''])
+  const [digits, setDigits] = useState(['', '', '', '', '', ''])
   const [cooldown, setCooldown] = useState(0)
   const [invalidIndexes, setInvalidIndexes] = useState([])
 
@@ -64,7 +64,7 @@ export default function VerifyAccountPage() {
 
           <div className="flex w-full max-w-[460px] justify-center px-[14.02px]">
             <p className="m-0 text-center text-[14.5px] leading-[21.75px] text-[#3d3c38]">
-              Kami telah mengirim kode 6 digit ke
+              Kami telah mengirim kode 6 digit ke 
               <strong id="verify-email-display" className="font-semibold text-[#141413]">{onboarding.email || 'nama@student.univ.ac.id'}</strong>.{' '}<br />
               Masukkan kode di bawah untuk melanjutkan.
             </p>
