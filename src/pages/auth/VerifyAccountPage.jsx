@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import OnboardingLayout from '@/layouts/OnboardingLayout'
 import ProgressStepper from '@/components/onboarding/ProgressStepper'
 import OtpInput from '@/components/ui/OtpInput'
@@ -50,12 +50,12 @@ export default function VerifyAccountPage() {
     <OnboardingLayout>
       <main className="flex min-h-screen w-full items-center justify-center p-6 max-[480px]:p-4" data-node-id="253:1358">
         <section className="flex w-full max-w-[720px] flex-col items-center gap-7 rounded-2xl border border-[#dcd9d0] bg-white p-[35px_52px_44px] shadow-[0px_4px_10px_rgba(20,20,19,0.04)] max-[480px]:gap-5 max-[480px]:p-[28px_18px_32px]" aria-labelledby="verify-title" data-node-id="208:3515">
-          <a className="flex w-fit self-start p-1 text-[#ff5500] transition hover:-translate-x-[3px] hover:text-[#4a4a4a]" href="/buat-akun" aria-label="Kembali">
+          <Link className="flex w-fit self-start p-1 text-[#ff5500] transition hover:-translate-x-[3px] hover:text-[#4a4a4a]" to="/buat-akun-mahasiswa" aria-label="Kembali">
             <svg width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M19 12H5" />
               <path d="M12 19l-7-7 7-7" />
             </svg>
-          </a>
+          </Link>
 
           <header className="flex w-full flex-col items-center gap-[10.59px]">
             <h1 id="verify-title" className="m-0 font-team text-[28px] font-bold leading-[33.6px] tracking-[-0.7px] text-[#ff5b0a] max-[480px]:text-2xl max-[480px]:leading-[29px]">Verifikasi Akunmu</h1>

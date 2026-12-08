@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import OnboardingLayout from '@/layouts/OnboardingLayout'
 import FormField from '@/components/onboarding/FormField'
 import ProgressStepper from '@/components/onboarding/ProgressStepper'
@@ -48,6 +48,13 @@ export default function RegisterOrganizationPage() {
     <OnboardingLayout>
       <main className="flex min-h-screen w-full items-center justify-center p-6 max-[480px]:p-4">
         <section className="flex w-full max-w-[720px] flex-col items-start gap-6 rounded-2xl border border-[#dcd9d0] bg-white p-[35px_52px_40px] shadow-[0px_4px_10px_rgba(20,20,19,0.04)] max-[480px]:gap-5 max-[480px]:p-[28px_18px_32px] min-[641px]:min-h-[456px]" aria-labelledby="organization-register-title">
+          <Link className="flex w-fit p-1 text-[#ff5500] transition hover:-translate-x-[3px] hover:text-[#4a4a4a]" to="/buat-akun" state={{ role: 'organization' }} aria-label="Kembali">
+            <svg width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M19 12H5" />
+              <path d="M12 19l-7-7 7-7" />
+            </svg>
+          </Link>
+
           <header className="flex w-full flex-col items-center gap-[5.6px]">
             <h1 id="organization-register-title" className="m-0 font-team text-[28px] font-bold leading-[33.6px] tracking-[-0.7px] text-[#ff5b0a] max-[480px]:text-2xl max-[480px]:leading-[29px]">Buat Akun Organisasi</h1>
             <p className="m-0 text-center text-[13.5px] leading-[19.58px] text-[#575652]">Publikasikan lomba dan bentuk tim terbaikmu</p>

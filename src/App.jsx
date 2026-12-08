@@ -2,6 +2,7 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import IconSprite from '@/components/ui/IconSprite'
 import { OnboardingProvider } from '@/context/OnboardingContext'
 import LoginPage from '@/pages/auth/LoginPage'
+import RegisterRolePage from '@/pages/auth/RegisterRolePage'
 import RegisterPage from '@/pages/auth/RegisterPage'
 import VerifyAccountPage from '@/pages/auth/VerifyAccountPage'
 import CompleteProfilePage from '@/pages/onboarding/student/CompleteProfilePage'
@@ -43,7 +44,8 @@ export default function App() {
         <Route path="/" element={<Navigate to="/login" replace />} />
 
         <Route path="/login" element={<LoginPage />} />
-        <Route path="/buat-akun" element={<RegisterPage />} />
+        <Route path="/buat-akun" element={<RegisterRolePage />} />
+        <Route path="/buat-akun-mahasiswa" element={<RegisterPage />} />
         <Route path="/verifikasi-akun" element={<VerifyAccountPage />} />
         <Route path="/lengkapi-profil" element={<CompleteProfilePage />} />
         <Route path="/spesialisasi" element={<SpecializationPage />} />

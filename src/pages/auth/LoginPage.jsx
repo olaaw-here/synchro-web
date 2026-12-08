@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import AuthLayout from '@/layouts/AuthLayout'
 import Toast from '@/components/ui/Toast'
 import useToast from '@/hooks/useToast'
@@ -177,7 +177,7 @@ export default function LoginPage() {
               </form>
             </div>
 
-            <a href="/buat-akun" className="absolute bottom-7 right-12 text-xs font-medium leading-4 text-[#ff5b0a] hover:underline max-[860px]:bottom-7 max-[860px]:left-1/2 max-[860px]:right-auto max-[860px]:-translate-x-1/2">Belum punya akun?</a>
+            <Link to="/buat-akun" className="absolute bottom-7 right-12 text-xs font-medium leading-4 text-[#ff5b0a] hover:underline max-[860px]:bottom-7 max-[860px]:left-1/2 max-[860px]:right-auto max-[860px]:-translate-x-1/2">Belum punya akun?</Link>
           </div>
         </section>
       </main>

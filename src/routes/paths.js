@@ -4,6 +4,7 @@ export const paths = {
   home: '/',
   login: '/login',
   register: '/buat-akun',
+  registerStudent: '/buat-akun-mahasiswa',
   verifyAccount: '/verifikasi-akun',
   completeProfile: '/lengkapi-profil',
   specialization: '/spesialisasi',
