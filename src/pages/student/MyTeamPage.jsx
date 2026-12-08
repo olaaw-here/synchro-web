@@ -14,7 +14,7 @@ export default function MyTeamPage() {
   const changeApplicantStatus = (status) => setApplicantStatus(status)
 
   return (
-    <DashboardLayout active="my-team" contentClassName="bg-[#fff8f5]">
+    <DashboardLayout active="my-team" contentClassName="bg-[#fff8f5]" logoVariant="orange">
       <main className="relative z-[1] mx-auto max-w-[1040px] px-8 max-[640px]:px-4">
         <StudentTopbar searchId="teamSearch" />
 

@@ -24,7 +24,7 @@ export default function ApplicationsPage() {
   }
 
   return (
-    <DashboardLayout active="applications">
+    <DashboardLayout active="applications" contentClassName="bg-[#fff8f5]" logoVariant="orange">
       <main className="relative z-[1] mx-auto max-w-[1040px] px-4">
         <StudentTopbar searchId="applicationSearch" value={query} onChange={(event) => setQuery(event.target.value)} />
 
