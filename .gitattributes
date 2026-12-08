@@ -1,0 +1,13 @@
+# Arsip Figma lama dan referensi desain tidak dihitung untuk statistik bahasa GitHub.
+# Tanpa ini, CSS arsip (main.css 211 KB + salinan) mendominasi dan repo terbaca sebagai CSS.
+legacy-archive/** linguist-vendored
+docs/design-reference/** linguist-vendored
+
+# Dokumentasi tidak dihitung sebagai bahasa pemrograman.
+docs/** linguist-documentation
+
+# Pastikan source utama tetap terdeteksi sebagai JavaScript/TypeScript.
+src/**/*.js linguist-detectable=true
+src/**/*.jsx linguist-detectable=true
+src/**/*.ts linguist-detectable=true
+src/**/*.tsx linguist-detectable=true
